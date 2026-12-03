@@ -1,0 +1,535 @@
+{
+  "upstream_repository": "QudeLeap/Lean-QECert",
+  "upstream_commit": "c0ff74952c65b48e2ba5430fc4dfa4459d120440",
+  "license": "Apache-2.0",
+  "upstream_lean": "v4.33.1",
+  "upstream_mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "target_lean": "v4.35.0-rc2",
+  "target_mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "namespace": "QEC.Coding.TannerLiftedProduct",
+  "purpose": "Actual finite-dimensional weight-two cusp space, genuine prime-away-level Hecke operator, Petersson self-adjointness and exact finite real-eigenvalue Fourier coefficient expansion. No arithmetic eigenvalue estimate is supplied.",
+  "new_module_count": 25,
+  "new_upstream_line_count": 4422,
+  "upstream_import_closure_count": 49,
+  "reused_modules": [
+    {
+      "upstream": "QEC.Coding.BalancedProduct.LPSArithmetic",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSArithmetic"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSResiduePrime",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSResiduePrime"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSResidueCoordinates",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSResidueCoordinates"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSQuaternion",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSQuaternion"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSQuaternionShell",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSQuaternionShell"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSQuaternionCount",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSQuaternionCount"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.FourSquareTheta",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.FourSquareTheta"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSTraceQuadraticForm",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSTraceQuadraticForm"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSTraceTheta",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSTraceTheta"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSAnalyticTheta",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSAnalyticTheta"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSThetaS",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSThetaS"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSThetaCharacteristics",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSThetaCharacteristics"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSThetaFourier",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSThetaFourier"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSGaussSquare",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSGaussSquare"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSGaussEvaluation",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSGaussEvaluation"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSQuadraticEisensteinSeries",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSQuadraticEisensteinSeries"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSQuadraticEisensteinModularForm",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSQuadraticEisensteinModularForm"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSQuadraticEisensteinCusps",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSQuadraticEisensteinCusps"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSQuadraticEisensteinCuspGeneral",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSQuadraticEisensteinCuspGeneral"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSEisensteinDifference",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSEisensteinDifference"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSChi4Eisenstein",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSChi4Eisenstein"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSIteratedEisenstein",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSIteratedEisenstein"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSModularDilation",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSModularDilation"
+    },
+    {
+      "upstream": "QEC.Coding.ExpanderCodes.LPSHeckePolynomial",
+      "local": "IntervalsTuran.OriginalProof.Vendor.QECert.HeckePolynomial"
+    }
+  ],
+  "pruning": "The direct import closure for this root contains no graph, centeredA, quantum, or Ramanujan-bound module. Reused existing verified vendor modules rather than copying their closure.",
+  "files": [
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSRelativeCosetDomain",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSRelativeCosetDomain",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSRelativeCosetDomain.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSRelativeCosetDomain.lean",
+      "upstream_git_blob": "4772b669d1299f159db0e0ae553fc66da9bac0d2",
+      "upstream_sha256": "ff4c3cc5f2b7a7534bc8048e0eac1f8585f5aa330e652cc06f2a58be27fb9ad9",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSRelativeCosetDomain.lean",
+      "local_sha256": "177409cbd6684ce1169dc84d18bedaa74c733444baa10304a8dada7493653dcd",
+      "upstream_lines": 192,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSHeckeRepresentatives",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSHeckeRepresentatives",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSHeckeRepresentatives.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSHeckeRepresentatives.lean",
+      "upstream_git_blob": "6eb271deaad315c900526004f4a9c53dd10bb0f6",
+      "upstream_sha256": "80c00755ede920718f9c901efb2cb96e97c724b045fb02cf1232076c3243b08d",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSHeckeRepresentatives.lean",
+      "local_sha256": "e51b19430499a0605d1a7b3ad225266691e5c1be730ad82a7cb6463f1374f1cf",
+      "upstream_lines": 351,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSHeckeIntersections",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSHeckeIntersections",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSHeckeIntersections.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSHeckeIntersections.lean",
+      "upstream_git_blob": "26bc25fd4a72a626ce51d4e73ac789490fb25b7b",
+      "upstream_sha256": "5d0010316f7524223cf892b64ffbb9401ade580099295d1bcd3d49c6c58422bb",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSHeckeIntersections.lean",
+      "local_sha256": "226ae327c79a75572b57245f59c247e380d9123648461ce5a0262d631614f99c",
+      "upstream_lines": 204,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSHeckeCosetAction",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSHeckeCosetAction",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSHeckeCosetAction.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSHeckeCosetAction.lean",
+      "upstream_git_blob": "dda089cee9a7a438627678b5620398612b3a3ae0",
+      "upstream_sha256": "6e00465996fbb83ae84569df02814c2b50e280a70311a621ba89b0241ab6452d",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSHeckeCosetAction.lean",
+      "local_sha256": "607c72d673b2b8d0d7e470791f251f9f858e39d901292c6fc2e51ddced6514cb",
+      "upstream_lines": 163,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSHeckeCosetCover",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSHeckeCosetCover",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSHeckeCosetCover.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSHeckeCosetCover.lean",
+      "upstream_git_blob": "03ee58a7c19becbea5c2e0e8d102f9c46c901d84",
+      "upstream_sha256": "7e84ea82b7b597dd92f324340f36507203b89cc480f5ed7b74608f9f05b41ad8",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSHeckeCosetCover.lean",
+      "local_sha256": "6332e485e5246a0ddf3a33eb55bff5b232fa2d87fe80d262c26e9399106f060b",
+      "upstream_lines": 73,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally.",
+        "Pinned-mathlib compatibility: replaced both old Equiv.setCongr equality-of-sets calls with Set.equivOfEq. The equivalence and theorem statements are unchanged."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSModularFundamentalDomain",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSModularFundamentalDomain",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSModularFundamentalDomain.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSModularFundamentalDomain.lean",
+      "upstream_git_blob": "a56da29ee9864b465d9c3bef6164589cd45beff9",
+      "upstream_sha256": "ddd651845468b7698b1eb5733e187ec7a53be6b0f1f015fc472279deadfedaef",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSModularFundamentalDomain.lean",
+      "local_sha256": "9ad2ab60bb66c6f41a365f55e51c219cb8aaa7782bd4e3db8d707987cbb3d783",
+      "upstream_lines": 303,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSCosetSectionDomain",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSCosetSectionDomain",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSCosetSectionDomain.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSCosetSectionDomain.lean",
+      "upstream_git_blob": "71f77eddfc9df9931b291c85a4052fc16e68e0a1",
+      "upstream_sha256": "1fbaad55869450c763ec781384558d0de9aad3661819122aa723433b375009a8",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSCosetSectionDomain.lean",
+      "local_sha256": "96523898a2a655640adbe0c843d4e609176c063c5f76c7e85f89303253b44160",
+      "upstream_lines": 123,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSCuspHorocycle",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSCuspHorocycle",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSCuspHorocycle.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSCuspHorocycle.lean",
+      "upstream_git_blob": "4ecd8dadd9ad8bc04bcda5e99b39c159e6b2ca24",
+      "upstream_sha256": "792791ffcecbd9d0597592f2658907bb8690f34ea0c8ee7ab308bac5a3d2c7da",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSCuspHorocycle.lean",
+      "local_sha256": "9346cbd1b7e73d6f7da3cbe2d586d40a861381f1328b901f13078f2a6ec290a3",
+      "upstream_lines": 383,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSPeterssonMeasure",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSPeterssonMeasure",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSPeterssonMeasure.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSPeterssonMeasure.lean",
+      "upstream_git_blob": "79b4371cf11bf1c8385ed0ee63c8010bbe261748",
+      "upstream_sha256": "0c04731b7cbc9cd86c266f7b9058697878bf7f3eb459d390e44def40b3dd483d",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSPeterssonMeasure.lean",
+      "local_sha256": "d377f21c5000b40917280be4a5545a1ba8a48d4c421d1218dad0d236d3e5ed38",
+      "upstream_lines": 75,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSCuspPeterssonTrace",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSCuspPeterssonTrace",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSCuspPeterssonTrace.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSCuspPeterssonTrace.lean",
+      "upstream_git_blob": "29cc1c02c4cef95a84c24969672f837f04587508",
+      "upstream_sha256": "7b6a03a6364e7f4daabb8aff2c2bd905a70d5dba5d636a473f018cee4e99abf0",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSCuspPeterssonTrace.lean",
+      "local_sha256": "7e11086bc456259d6850bfd6ad47b7b354b275840ecd1a58031443dd4e4a378f",
+      "upstream_lines": 514,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSCuspPeterssonPositive",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSCuspPeterssonPositive",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSCuspPeterssonPositive.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSCuspPeterssonPositive.lean",
+      "upstream_git_blob": "56f904f540b5cc82db8e915850ebae59859dd3d5",
+      "upstream_sha256": "0266d3e71d54b4bcc32a96b53f87ff2a67fa9e6f506e70e02aa0d971a6b7064b",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSCuspPeterssonPositive.lean",
+      "local_sha256": "b511aaf0ba9daa356f01a0551210588e1941156916f7e95a46aad92f77accbf4",
+      "upstream_lines": 124,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSGamma0PeterssonDomain",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSGamma0PeterssonDomain",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSGamma0PeterssonDomain.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSGamma0PeterssonDomain.lean",
+      "upstream_git_blob": "d2412e25bbe7ff9fd277629b391526caa455de18",
+      "upstream_sha256": "5832758f5ec5b099deb9b443fad5bc6472c252408cef76ff3037e02f25eae17d",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSGamma0PeterssonDomain.lean",
+      "local_sha256": "71eba1c94ec5b71902bb3ddcfdaef5f3e075751efad7da3c30f7654d36428724",
+      "upstream_lines": 158,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSEffectiveRelativeCosets",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSEffectiveRelativeCosets",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSEffectiveRelativeCosets.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSEffectiveRelativeCosets.lean",
+      "upstream_git_blob": "b6458bc845912b40e5f0841aa3a08a12a098d6c1",
+      "upstream_sha256": "92663d2e4ee8dbcd29ba4ed0d2d9d9e9cdc573beb77f4abf04932618b9fee356",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSEffectiveRelativeCosets.lean",
+      "local_sha256": "d042593294f89ccd40c83e4abb1b567071f897ee93e8a0cbecaad8512b41a18f",
+      "upstream_lines": 77,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSHeckeEffectiveCovers",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSHeckeEffectiveCovers",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSHeckeEffectiveCovers.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSHeckeEffectiveCovers.lean",
+      "upstream_git_blob": "06e3b0093b4ad23c74e95cc2862082bfbd071ec8",
+      "upstream_sha256": "702986fc9ff40c522fb13b195c62cebe6af9df62de3d676421ea3ec95d835621",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSHeckeEffectiveCovers.lean",
+      "local_sha256": "f5eeac33d12ba5a827a33f8941bdba95991fd3e0163ffe0a90b8712fbf916bcb",
+      "upstream_lines": 198,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSCuspHecke",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSCuspHecke",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSCuspHecke.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSCuspHecke.lean",
+      "upstream_git_blob": "0a0391051a9f01b4c25bb5382d0665efed52ae9c",
+      "upstream_sha256": "fb253236577716200665711b6655d6d846d9fa76da52348188184230d8a5c101",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSCuspHecke.lean",
+      "local_sha256": "bb283e012ca847fb8da4f76a1db2509bc64a42904624991328b9754a45357a73",
+      "upstream_lines": 85,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSHeckeCoefficients",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSHeckeCoefficients",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSHeckeCoefficients.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSHeckeCoefficients.lean",
+      "upstream_git_blob": "d2cf5008ed7e3a39f0d5d6bd1dccb481b4a1891f",
+      "upstream_sha256": "aa3fac49b2c32622730a8e9a83893008f8f0b82eb3c7a2cad05f54127b7e1f11",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSHeckeCoefficients.lean",
+      "local_sha256": "0476b768cf50f32ddea20fff7713035d6ddce170971ed39449191b53898dc60a",
+      "upstream_lines": 296,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSPeterssonDomainTransfer",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSPeterssonDomainTransfer",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSPeterssonDomainTransfer.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSPeterssonDomainTransfer.lean",
+      "upstream_git_blob": "5435a8df8ed12838e30413c979683ffd45477448",
+      "upstream_sha256": "037eb3c2e850de2d1dd6d7fa872ec84a7d1648ff338571d1639863e30c64d598",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSPeterssonDomainTransfer.lean",
+      "local_sha256": "c3db6e63add7f569ac3a79bc705e9f371ed6ee7072a7da1cdfd47216b37b9a6c",
+      "upstream_lines": 65,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSHeckePeterssonIntegrals",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSHeckePeterssonIntegrals",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSHeckePeterssonIntegrals.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSHeckePeterssonIntegrals.lean",
+      "upstream_git_blob": "cf2a5c7590175e275a99281c70d5db96855b5871",
+      "upstream_sha256": "3889740c5e71b2d5dd0c1b1b36ce095d9768849ac47d53123e078d497838a2f3",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSHeckePeterssonIntegrals.lean",
+      "local_sha256": "390d516ffe3181419071f1c1f9cd056e53017b80e8de15b5da35e78e144da173",
+      "upstream_lines": 151,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSHeckeCommonDomain",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSHeckeCommonDomain",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSHeckeCommonDomain.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSHeckeCommonDomain.lean",
+      "upstream_git_blob": "a788c3d8491621904f3ddc7d4fc8813f908899f0",
+      "upstream_sha256": "74cd6d1f5fbb56c3e4a83d4fdd63d4debd1d76d8a9315dd811aacfa5ededb9e7",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSHeckeCommonDomain.lean",
+      "local_sha256": "3c5d78c2abe759c679e5bec54926fd94e804d3315665e1deab1fa8b8b0253777",
+      "upstream_lines": 182,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSHeckeAdjointDensities",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSHeckeAdjointDensities",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSHeckeAdjointDensities.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSHeckeAdjointDensities.lean",
+      "upstream_git_blob": "a60cbb6a83da54db97acffa059be7a632971095e",
+      "upstream_sha256": "2fd45436b263751089ea027930888f5cb5921909330a3187313d966571c016cb",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSHeckeAdjointDensities.lean",
+      "local_sha256": "af57f20bda2e954131da09c4edbc50f5ec646e2a5c828943945cbe5a3168af82",
+      "upstream_lines": 126,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSHeckePeterssonAdjunction",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSHeckePeterssonAdjunction",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSHeckePeterssonAdjunction.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSHeckePeterssonAdjunction.lean",
+      "upstream_git_blob": "82254454a9aa6b54103023a2ab9a3d2259985a98",
+      "upstream_sha256": "c394676f05a458c7772d21ea58c520659fecb97358e1f4488b4c387725da8b38",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSHeckePeterssonAdjunction.lean",
+      "local_sha256": "12b4d20331185285a88ed46c57dc32b939d7b3e093a521b82057211871830035",
+      "upstream_lines": 92,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSFourierPeriodChange",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSFourierPeriodChange",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSFourierPeriodChange.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSFourierPeriodChange.lean",
+      "upstream_git_blob": "eac1ae0a862691543d65848548574040d03452ba",
+      "upstream_sha256": "3229c2583599d1a39dc1d9b778305778cccba47f5a102b00360fde3fe4225753",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSFourierPeriodChange.lean",
+      "local_sha256": "1a3fc29e681f4b83153a3f97625326ec462bf84824ef02e2a1d356614293afda",
+      "upstream_lines": 68,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSCongruenceSturm",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSCongruenceSturm",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSCongruenceSturm.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSCongruenceSturm.lean",
+      "upstream_git_blob": "1b4ae359c02e7675094b1dada56036ab89d3ada4",
+      "upstream_sha256": "0d713059123ef44ff7e7f5c296df27e649e7cdbe7d49addaa7bb4d3ecb691884",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSCongruenceSturm.lean",
+      "local_sha256": "de2bba0c9d8007be4e2dbf034b01c24f240b8572c5068573451bb0f7e125b870",
+      "upstream_lines": 148,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally.",
+        "Pinned-Lean elaboration compatibility: supplied the explicit summand f in Finset.single_le_sum for the ENat Fourier-order sum; the inequality and proof argument are unchanged."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSCongruenceFiniteDimension",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSCongruenceFiniteDimension",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSCongruenceFiniteDimension.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSCongruenceFiniteDimension.lean",
+      "upstream_git_blob": "b3602d68458389f81df1da72fb58f3b921ab3f06",
+      "upstream_sha256": "47b6a53700e64b758157837630258cdc52821d0cadf700d3ee89ffd9d3ac65ef",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSCongruenceFiniteDimension.lean",
+      "local_sha256": "14a2aabf00a86d4fa03657f96e7f3652ebdd6ab51de2981dcff2c8298ba81dc8",
+      "upstream_lines": 155,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertHeckeSpace.LPSCuspHeckeRealSpectrum",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSCuspHeckeRealSpectrum",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSCuspHeckeRealSpectrum.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSCuspHeckeRealSpectrum.lean",
+      "upstream_git_blob": "bbb1f18b4235d24dc26429cb3a12f8eca751dfe2",
+      "upstream_sha256": "42d461d53a43bf29075c28dcdf33a11f6895e8b62557f275c1f54b1b3ca243df",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSCuspHeckeRealSpectrum.lean",
+      "local_sha256": "1bb39e043bcfeab64fa99cc2c62141093a4144b4d2a5419387476a4b5da84a85",
+      "upstream_lines": 116,
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Rewrote internal imports to the new Hecke-space slice or existing QECertTheta/HeckePolynomial modules; original namespaces retained.",
+        "Restored upstream project setting autoImplicit=false locally."
+      ]
+    }
+  ],
+  "verification_status": "passed: every new module compiled; independent exact-type checks passed; every new public/private declaration transitively uses only standard axioms",
+  "license_git_blob": "4dd62786880b89b91b83539be3d8f33079a11ef4",
+  "license_sha256": "e9349497d7989d39cb0ce364c6abe20c45e6331d5585f6db31537c08fd0977eb",
+  "notice": "No upstream NOTICE file at the pinned source commit.",
+  "local_line_count": 4875,
+  "body_comparison": "All mathematical bodies exactly match the pinned upstream source after only the two file-specific compatibility repairs recorded in changes and compatibility.patch.",
+  "verification": {
+    "new_module_count": 25,
+    "new_declarations": 475,
+    "new_theorems": 425,
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "result": "verification/hecke-space-result.json",
+    "full_project_rebuild_claimed": false
+  }
+}

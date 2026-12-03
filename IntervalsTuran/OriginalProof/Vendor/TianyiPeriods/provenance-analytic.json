@@ -1,0 +1,446 @@
+{
+  "repository": "https://github.com/TianyiPeng/fermats-last-theorem",
+  "commit": "9e5f05a13048588eeef806e16f4cb2161801bc8a",
+  "upstream_toolchain": "leanprover/lean4:v4.33.1",
+  "upstream_mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "port_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "port_mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "scope": "Explicit current-pin split port of Basic, Primitives and PeriodMap only. Other TianyiPeriods modules have independent provenance records. This is not an original-pin full external closure acceptance.",
+  "original_sources": [
+    {
+      "path": "Definitions/Def_ModularCurve_PeriodLattice.lean",
+      "sha256": "4ee28c62b56592f494a7b088a7bd148db47df1333c90338b1be4483c99d8c633",
+      "lines": 298,
+      "bytes": 13152,
+      "retained_copy": "upstream/Def_ModularCurve_PeriodLattice.lean.txt",
+      "matches_fixed_archive_index": true
+    },
+    {
+      "path": "Definitions/Def_ModularCurve_PeriodMap.lean",
+      "sha256": "f8e6563cf021111e708cf7d769dd7101365a52f710a21542635c71671f7c513f",
+      "lines": 81,
+      "bytes": 2760,
+      "retained_copy": "upstream/Def_ModularCurve_PeriodMap.lean.txt",
+      "matches_fixed_archive_index": true
+    },
+    {
+      "path": "Definitions/Def_ModularCurve_PeriodMapBundled.lean",
+      "sha256": "2c3869ba01fbedbb5e4f34ffd67120aad6aedf37fae0f43e8bd9f78d7df59335",
+      "lines": 30,
+      "bytes": 1288,
+      "retained_copy": "upstream/Def_ModularCurve_PeriodMapBundled.lean.txt",
+      "matches_fixed_archive_index": true
+    },
+    {
+      "path": "Definitions/Def_ModularCurve_PeriodOf.lean",
+      "sha256": "f0fe9df2f72b6f64175191aafe8139428c1de2359eaecbd7ed4d2b235fca4cee",
+      "lines": 132,
+      "bytes": 5629,
+      "retained_copy": "upstream/Def_ModularCurve_PeriodOf.lean.txt",
+      "matches_fixed_archive_index": true
+    },
+    {
+      "path": "P2M/Sol/S_Subgroup_IsArithmetic_exists_nat_mem_strictPeriods_conj.lean",
+      "sha256": "04c5c8b9ef66fc80d1ced92f116cf470a2f102b45f465f6ce7a6801b0090e2ec",
+      "lines": 31,
+      "bytes": 1613,
+      "retained_copy": "upstream/S_Subgroup_IsArithmetic_exists_nat_mem_strictPeriods_conj.lean.txt",
+      "matches_fixed_archive_index": true
+    },
+    {
+      "path": "Theorems/Thm_Subgroup_IsArithmetic_exists_nat_mem_strictPeriods_conj.lean",
+      "sha256": "6815f5cd8aea246b2186e33696e2db88912e99861e1615a6f0aed1bc1431f433",
+      "lines": 6,
+      "bytes": 541,
+      "retained_copy": "upstream/Thm_Subgroup_IsArithmetic_exists_nat_mem_strictPeriods_conj.lean.txt",
+      "matches_fixed_archive_index": true
+    },
+    {
+      "path": "P2M/Sol/S_ModularCurve_exists_hasEquivariantPrimitiveOf.lean",
+      "sha256": "4174af2b3e3311cb1e04cb488ec7076c6e1f123774bd105cc7255790231b36bd",
+      "lines": 226,
+      "bytes": 11083,
+      "retained_copy": "upstream/S_ModularCurve_exists_hasEquivariantPrimitiveOf.lean.txt",
+      "matches_fixed_archive_index": true
+    },
+    {
+      "path": "Theorems/Thm_ModularCurve_exists_hasEquivariantPrimitiveOf.lean",
+      "sha256": "4795a988993421052077380f27cce109322804a4eead405a8433ca70aef2a8ad",
+      "lines": 12,
+      "bytes": 499,
+      "retained_copy": "upstream/Thm_ModularCurve_exists_hasEquivariantPrimitiveOf.lean.txt",
+      "matches_fixed_archive_index": true
+    },
+    {
+      "path": "P2M/Sol/S_ModularCurve_periodOf_apply_eq_sub_of_hasEquivariantPrimitiveOf.lean",
+      "sha256": "24a51274c2f06f01d08cda7fe5475519a2007c0dbc9809c05c3a6d9a5877313f",
+      "lines": 93,
+      "bytes": 4590,
+      "retained_copy": "upstream/S_ModularCurve_periodOf_apply_eq_sub_of_hasEquivariantPrimitiveOf.lean.txt",
+      "matches_fixed_archive_index": true
+    },
+    {
+      "path": "Theorems/Thm_ModularCurve_periodOf_apply_eq_sub_of_hasEquivariantPrimitiveOf.lean",
+      "sha256": "26b803927f0ac41f9cf4a9973c8960013acf3a798066eb3f68cc2d9cd5b1065d",
+      "lines": 14,
+      "bytes": 656,
+      "retained_copy": "upstream/Thm_ModularCurve_periodOf_apply_eq_sub_of_hasEquivariantPrimitiveOf.lean.txt",
+      "matches_fixed_archive_index": true
+    },
+    {
+      "path": "P2M/Sol/S_ModularCurve_periodMapOf_apply_eq_periodOf.lean",
+      "sha256": "818f6347b242541f97c34c129deaec5ea01e7ffa27da6c4551874f8cab2bfa78",
+      "lines": 19,
+      "bytes": 836,
+      "retained_copy": "upstream/S_ModularCurve_periodMapOf_apply_eq_periodOf.lean.txt",
+      "matches_fixed_archive_index": true
+    },
+    {
+      "path": "Theorems/Thm_ModularCurve_periodMapOf_apply_eq_periodOf.lean",
+      "sha256": "2d66ca4563ae4d1bccf47bba594892d972f7c0d53f8ef4f2ebf6cd97dc247d14",
+      "lines": 12,
+      "bytes": 504,
+      "retained_copy": "upstream/Thm_ModularCurve_periodMapOf_apply_eq_periodOf.lean.txt",
+      "matches_fixed_archive_index": true
+    }
+  ],
+  "port_files": [
+    {
+      "path": "Basic.lean",
+      "sha256": "aac5d3d2257141619d3687c0d789c5f7d7e289344bc4908c81600388e9742627",
+      "lines": 337,
+      "bytes": 13624,
+      "imports": [
+        "Mathlib.Analysis.Complex.UpperHalfPlane.FunctionsBoundedAtInfty",
+        "Mathlib.Analysis.Complex.UpperHalfPlane.Manifold",
+        "Mathlib.NumberTheory.ModularForms.Basic",
+        "Mathlib.NumberTheory.ModularForms.CongruenceSubgroups",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic",
+        "Mathlib.LinearAlgebra.Dual.Defs",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "source_selections": [
+        {
+          "source_path": "Definitions/Def_ModularCurve_PeriodLattice.lean",
+          "lines_inclusive": [
+            5,
+            108
+          ],
+          "sha256": "2690d38add3e50dcc6f4c008b92919e05777d63c3725cf8a9553e2f08fcb10bf",
+          "appended_scope_closures": "\nend ModularCurve\nend\n\n"
+        },
+        {
+          "source_path": "Definitions/Def_ModularCurve_PeriodMap.lean",
+          "lines_inclusive": [
+            4,
+            81
+          ],
+          "sha256": "538c191101022a20425e6d7b110f7e4129d46c55cb0438f056920911d1aea177",
+          "appended_scope_closures": "\n"
+        },
+        {
+          "source_path": "Definitions/Def_ModularCurve_PeriodMapBundled.lean",
+          "lines_inclusive": [
+            6,
+            30
+          ],
+          "sha256": "fd0208bdbc65c6e7d0b2ed124998ac5d6a15fadf0d63764d0f8c4b5c03e6011b",
+          "appended_scope_closures": "\n"
+        },
+        {
+          "source_path": "Definitions/Def_ModularCurve_PeriodOf.lean",
+          "lines_inclusive": [
+            7,
+            106
+          ],
+          "sha256": "d81666a2c154e17f3b015a00b861bd83188afec214c4704e383e0080010c17f8",
+          "appended_scope_closures": "\nend\n"
+        }
+      ],
+      "preserved_mathematical_ranges": [
+        {
+          "source_path": "Definitions/Def_ModularCurve_PeriodLattice.lean",
+          "lines_inclusive": [
+            5,
+            108
+          ],
+          "sha256": "2690d38add3e50dcc6f4c008b92919e05777d63c3725cf8a9553e2f08fcb10bf",
+          "byte_identical_in_port": true
+        },
+        {
+          "source_path": "Definitions/Def_ModularCurve_PeriodMap.lean",
+          "lines_inclusive": [
+            4,
+            81
+          ],
+          "sha256": "538c191101022a20425e6d7b110f7e4129d46c55cb0438f056920911d1aea177",
+          "byte_identical_in_port": true
+        },
+        {
+          "source_path": "Definitions/Def_ModularCurve_PeriodMapBundled.lean",
+          "lines_inclusive": [
+            6,
+            30
+          ],
+          "sha256": "fd0208bdbc65c6e7d0b2ed124998ac5d6a15fadf0d63764d0f8c4b5c03e6011b",
+          "byte_identical_in_port": true
+        },
+        {
+          "source_path": "Definitions/Def_ModularCurve_PeriodOf.lean",
+          "lines_inclusive": [
+            7,
+            106
+          ],
+          "sha256": "d81666a2c154e17f3b015a00b861bd83188afec214c4704e383e0080010c17f8",
+          "byte_identical_in_port": true
+        }
+      ],
+      "baseline": {
+        "path": "verification/next-v0.6/period-analytic-baseline/Basic.lean.txt",
+        "sha256": "803fc5674d4cf47e3fadc9326c439cd6391be4d2537e56aeda40cb4acc6db481"
+      },
+      "patch": {
+        "path": "port-analytic-basic.patch",
+        "sha256": "1b25fb9e8c15dea1ec4c6b67ff6a0a3c5a6aca13147e1c3d3360c580e26611ad"
+      }
+    },
+    {
+      "path": "Primitives.lean",
+      "sha256": "6aae22deda18ff988ad131a9327c207c3531f7ac6e9f07e7d0dadf151c317660",
+      "lines": 292,
+      "bytes": 13999,
+      "imports": [
+        "IntervalsTuran.OriginalProof.Vendor.TianyiPeriods.Basic",
+        "Mathlib.Analysis.Complex.HasPrimitives",
+        "Mathlib.Analysis.Complex.RemovableSingularity",
+        "Mathlib.Analysis.Calculus.MeanValue",
+        "Mathlib.NumberTheory.ModularForms.QExpansion",
+        "Mathlib.NumberTheory.ModularForms.Cusps",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "source_selections": [
+        {
+          "source_path": "P2M/Sol/S_Subgroup_IsArithmetic_exists_nat_mem_strictPeriods_conj.lean",
+          "lines_inclusive": [
+            3,
+            31
+          ],
+          "sha256": "81ebe61fa430f19c9cc911a82a28d24ec5f1aad477ea9e8eccd778cebbe38c98",
+          "appended_scope_closures": "\nend P2MW.S_Subgroup_IsArithmetic_exists_nat_mem_strictPeriods_conj\n\n"
+        },
+        {
+          "source_path": "Theorems/Thm_Subgroup_IsArithmetic_exists_nat_mem_strictPeriods_conj.lean",
+          "lines_inclusive": [
+            5,
+            6
+          ],
+          "sha256": "de32ea1c7e9c42209e4d9990ac1dbdb5e207a5fcb995313d4e37b2014bd5641e",
+          "appended_scope_closures": "\n"
+        },
+        {
+          "source_path": "P2M/Sol/S_ModularCurve_exists_hasEquivariantPrimitiveOf.lean",
+          "lines_inclusive": [
+            5,
+            226
+          ],
+          "sha256": "2a35d04a0a3c177d8e3336cb5a2118e0c8492d7a24ce42b00006abb88654d9f2",
+          "appended_scope_closures": "\nend P2MW.S_ModularCurve_exists_hasEquivariantPrimitiveOf\n\n"
+        },
+        {
+          "source_path": "Theorems/Thm_ModularCurve_exists_hasEquivariantPrimitiveOf.lean",
+          "lines_inclusive": [
+            6,
+            12
+          ],
+          "sha256": "38c362a7fd1b43f76f0eb22a2e92b86cab852f5b16f286167bfa113652104146",
+          "appended_scope_closures": "\n"
+        }
+      ],
+      "preserved_mathematical_ranges": [
+        {
+          "source_path": "P2M/Sol/S_Subgroup_IsArithmetic_exists_nat_mem_strictPeriods_conj.lean",
+          "lines_inclusive": [
+            3,
+            31
+          ],
+          "sha256": "81ebe61fa430f19c9cc911a82a28d24ec5f1aad477ea9e8eccd778cebbe38c98",
+          "byte_identical_in_port": true
+        },
+        {
+          "source_path": "P2M/Sol/S_ModularCurve_exists_hasEquivariantPrimitiveOf.lean",
+          "lines_inclusive": [
+            16,
+            226
+          ],
+          "sha256": "31a040d427b7a5fb51e08f7582b246d34230f171d44e0eb7f31c7f2d0b068975",
+          "byte_identical_in_port": true
+        }
+      ],
+      "baseline": {
+        "path": "verification/next-v0.6/period-analytic-baseline/Primitives.lean.txt",
+        "sha256": "e37fb04038fa120142155bd2fe1ca1e0545d398cebde49575dfb5ddabcc19aad"
+      },
+      "patch": {
+        "path": "port-analytic-primitives.patch",
+        "sha256": "f11249208e23b0799c980bf56ab2c7a05cc12727422ec559ec6410321d00de10"
+      }
+    },
+    {
+      "path": "PeriodMap.lean",
+      "sha256": "3441b175908796e9115ae354135866e5268ccd7374b96e109bb2b68d44d49e7f",
+      "lines": 135,
+      "bytes": 6236,
+      "imports": [
+        "IntervalsTuran.OriginalProof.Vendor.TianyiPeriods.Primitives",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus"
+      ],
+      "source_selections": [
+        {
+          "source_path": "P2M/Sol/S_ModularCurve_periodOf_apply_eq_sub_of_hasEquivariantPrimitiveOf.lean",
+          "lines_inclusive": [
+            4,
+            93
+          ],
+          "sha256": "cd7eb626038426ceb425d6a232cc2a4757ceb05a8ce34e251829fb02c9ca3a41",
+          "appended_scope_closures": "\nend P2MW.S_ModularCurve_periodOf_apply_eq_sub_of_hasEquivariantPrimitiveOf\n\n"
+        },
+        {
+          "source_path": "Theorems/Thm_ModularCurve_periodOf_apply_eq_sub_of_hasEquivariantPrimitiveOf.lean",
+          "lines_inclusive": [
+            6,
+            14
+          ],
+          "sha256": "f500d269ab777a55a659bb96f80329003288f47488d98b5bc04e7f6ab69f2455",
+          "appended_scope_closures": "\n"
+        },
+        {
+          "source_path": "P2M/Sol/S_ModularCurve_periodMapOf_apply_eq_periodOf.lean",
+          "lines_inclusive": [
+            6,
+            19
+          ],
+          "sha256": "2b0d4f102efd9ee4f3fa1a3bd436cc2b0c9a62547ac4300a0ceada4a5d03eeac",
+          "appended_scope_closures": "\nend P2MW.S_ModularCurve_periodMapOf_apply_eq_periodOf\n\n"
+        },
+        {
+          "source_path": "Theorems/Thm_ModularCurve_periodMapOf_apply_eq_periodOf.lean",
+          "lines_inclusive": [
+            6,
+            12
+          ],
+          "sha256": "2135967b94ea26e6c33b1848fede69151fa4b662d0edc31854f4b3d1e0532a6c",
+          "appended_scope_closures": "\n"
+        }
+      ],
+      "preserved_mathematical_ranges": [
+        {
+          "source_path": "P2M/Sol/S_ModularCurve_periodOf_apply_eq_sub_of_hasEquivariantPrimitiveOf.lean",
+          "lines_inclusive": [
+            4,
+            11
+          ],
+          "sha256": "7fea3f40262aceee58d20378d77edbbe38fa954ae3f119c16c694dbcebfa2238",
+          "byte_identical_in_port": true
+        },
+        {
+          "source_path": "P2M/Sol/S_ModularCurve_periodOf_apply_eq_sub_of_hasEquivariantPrimitiveOf.lean",
+          "lines_inclusive": [
+            16,
+            22
+          ],
+          "sha256": "a3115c5f352f52562685b9d41d1d1397c6d328f84284d7ff44c9ea388d8a2b62",
+          "byte_identical_in_port": true
+        },
+        {
+          "source_path": "P2M/Sol/S_ModularCurve_periodOf_apply_eq_sub_of_hasEquivariantPrimitiveOf.lean",
+          "lines_inclusive": [
+            27,
+            93
+          ],
+          "sha256": "9785b1788fa5fa6d0c3a8d718d25250f81dcbb82713d5db92656b7f144a2f24a",
+          "byte_identical_in_port": true
+        },
+        {
+          "source_path": "P2M/Sol/S_ModularCurve_periodMapOf_apply_eq_periodOf.lean",
+          "lines_inclusive": [
+            6,
+            19
+          ],
+          "sha256": "2b0d4f102efd9ee4f3fa1a3bd436cc2b0c9a62547ac4300a0ceada4a5d03eeac",
+          "byte_identical_in_port": true
+        }
+      ],
+      "baseline": {
+        "path": "verification/next-v0.6/period-analytic-baseline/PeriodMap.lean.txt",
+        "sha256": "710c48587e853bff4b0306bd0a597dd5b4b1e99e5da0b735a1aae41c8e94a749"
+      },
+      "patch": {
+        "path": "port-analytic-periodmap.patch",
+        "sha256": "a755c84ddab6ede1acbd0c0322cc69d29d85a327d83965bee83e66b5498fe9ae"
+      }
+    }
+  ],
+  "public_theorems": [
+    "Subgroup.IsArithmetic.exists_nat_mem_strictPeriods_conj",
+    "ModularCurve.exists_hasEquivariantPrimitiveOf",
+    "ModularCurve.periodOf_apply_eq_sub_of_hasEquivariantPrimitiveOf",
+    "ModularCurve.periodMapOf_apply_eq_periodOf"
+  ],
+  "public_statements_unchanged": true,
+  "structural_changes": [
+    "Replaced Mathlib umbrella and unrelated project imports with named Mathlib prerequisites.",
+    "Selected actual period definition sections; omitted unrelated Hecke and Petersson sections.",
+    "Added module headers, exposed public sections, and explicit scope closures.",
+    "Removed P2M registration-only p2m_export commands, replaced p2m_open with open _root_.ModularCurve, and replaced public p2m_exact_reverting wrappers with direct applications of original solution theorems."
+  ],
+  "proof_body_changes": [
+    {
+      "port": "PeriodMap.lean",
+      "source_path": "P2M/Sol/S_ModularCurve_periodOf_apply_eq_sub_of_hasEquivariantPrimitiveOf.lean",
+      "source_lines_inclusive": [
+        23,
+        26
+      ],
+      "old": "  convert this using 1\n  · rfl\n  · rfl\n  ring\n",
+      "new": "  convert this using 1 <;> ring\n",
+      "reason": "Current convert automatically closes the two definitionally equal function/basepoint goals; ring proves the same remaining derivative identity."
+    }
+  ],
+  "licenses": {
+    "LICENSE": {
+      "sha256": "746bc52848eabf8765635fe532e0680756a10b18e7b3fb26e7433ab4edf34034",
+      "unchanged_from_upstream": true
+    },
+    "NOTICE": {
+      "sha256": "42b1821f19a6aaa25e6811d22ab8f2fdc6433d4a37bc810b1cfafa5b6dd6b0b6",
+      "unchanged_from_upstream": true
+    },
+    "ATTRIBUTION.md": {
+      "sha256": "698fb76c8d80b2ed78ebd48b271f2ee5815b3654fb8ec5c699b21b16ce0d9698",
+      "unchanged_from_upstream": true
+    }
+  },
+  "validation": {
+    "compile": "passed",
+    "build_records": [
+      "verification/next-v0.6/period-basic-build.json",
+      "verification/next-v0.6/period-primitives-build.json",
+      "verification/next-v0.6/period-map-build.json"
+    ],
+    "exact_types": "passed",
+    "axiom_audit": "passed",
+    "permitted_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "audit_record": "verification/next-v0.6/period-analytic-audit.json",
+    "declaration_count_including_generated": 107,
+    "theorem_count_including_generated": 84,
+    "unexpected_axioms": []
+  }
+}

@@ -1,0 +1,34 @@
+--- upstream-body/QEC/Coding/ExpanderCodes/LPSHeckeCosetCover.lean
++++ local-body/IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSHeckeCosetCover.lean
+@@ -19,7 +19,7 @@
+   exact (Subgroup.quotientEquivOfEq (lpsHeckeIndex_stabilizer_none N p hNp).symm).trans
+     (((MulAction.orbitEquivQuotientStabilizer (CongruenceSubgroup.Gamma0 N)
+       (none:Option (Fin p))).symm).trans
+-      ((Equiv.setCongr (lpsHeckeIndex_orbit_none N p hNp)).trans (Equiv.Set.univ (Option (Fin p)))))
++      ((Set.equivOfEq (lpsHeckeIndex_orbit_none N p hNp)).trans (Equiv.Set.univ (Option (Fin p)))))
+ 
+ /-- The exact original relative Gamma0(Np) index is p+1. -/
+ lemma lpsHeckeIntersection_index (N p : ℕ) [Fact p.Prime] (hNp : p.Coprime N) :
+@@ -47,7 +47,7 @@
+   exact (Subgroup.quotientEquivOfEq (lpsHeckeIndex_stabilizer_some_zero N p hNp).symm).trans
+     (((MulAction.orbitEquivQuotientStabilizer (CongruenceSubgroup.Gamma0 N)
+       (some ⟨0,(Fact.out:p.Prime).pos⟩:Option (Fin p))).symm).trans
+-      ((Equiv.setCongr (lpsHeckeIndex_orbit N p hNp _)).trans (Equiv.Set.univ (Option (Fin p)))))
++      ((Set.equivOfEq (lpsHeckeIndex_orbit N p hNp _)).trans (Equiv.Set.univ (Option (Fin p)))))
+ 
+ /-- The second true left-coset equivalence evaluates by the inverse actor at the zero finite index. -/
+ lemma lpsHeckeConjugateCosetEquiv_mk (N p : ℕ) [Fact p.Prime]
+--- upstream-body/QEC/Coding/ExpanderCodes/LPSCongruenceSturm.lean
++++ local-body/IntervalsTuran/OriginalProof/Vendor/QECertHeckeSpace/LPSCongruenceSturm.lean
+@@ -116,7 +116,10 @@
+     simp [q0,SlashInvariantForm.quotientFunc_mk]
+   rw [lpsGamma0Norm_qExpansion_product,PowerSeries.order_prod]
+   rw [←h0]
+-  exact Finset.single_le_sum (fun _ _ => (show (0 : ℕ∞) ≤ _ from bot_le)) (Finset.mem_univ q0)
++  exact Finset.single_le_sum
++    (f := fun q => (UpperHalfPlane.qExpansion (N:ℝ)
++      (SlashInvariantForm.quotientFunc f q)).order)
++    (fun _ _ => (show (0 : ℕ∞) ≤ _ from bot_le)) (Finset.mem_univ q0)
+ 
+ /-- Cancel the positive integer width to compare the actual unit-width Fourier orders. -/
+ lemma lpsGamma0Norm_order (N : ℕ) [NeZero N] (k : ℤ)

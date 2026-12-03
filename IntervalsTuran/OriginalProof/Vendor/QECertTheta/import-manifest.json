@@ -1,0 +1,496 @@
+{
+  "upstream_repository": "QudeLeap/Lean-QECert",
+  "upstream_commit": "c0ff74952c65b48e2ba5430fc4dfa4459d120440",
+  "license": "Apache-2.0",
+  "upstream_lean": "v4.33.1",
+  "upstream_mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "target_lean": "v4.35.0-rc2",
+  "target_mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "purpose": "Actual weight-two LPS theta modular form and genuine cusp-form remainder with exact representation-count coefficients; no Ramanujan coefficient bound is claimed.",
+  "namespace": "QEC.Coding.TannerLiftedProduct",
+  "imports_not_included": [
+    "LPSModularTraceBridge and its graph/spectral closure"
+  ],
+  "files": [
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSArithmetic",
+      "upstream_module": "QEC.Coding.BalancedProduct.LPSArithmetic",
+      "upstream_path": "QEC/Coding/BalancedProduct/LPSArithmetic.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/BalancedProduct/LPSArithmetic.lean",
+      "upstream_git_blob": "99e1c943d836bb1dd0582952a31dd35a2a4d3d07",
+      "upstream_sha256": "b76956b30d848f2644f222d820174b574160ff1a7b7f96cf679eece7ccdd803e",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSArithmetic.lean",
+      "local_sha256": "c69cd3845b5b13023f518703c1badcbd960cc16f30839170e614fa9244b2ce94",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSResiduePrime",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSResiduePrime",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSResiduePrime.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSResiduePrime.lean",
+      "upstream_git_blob": "33ba5a8a504104b95249f072af77e0dfcefd9cf5",
+      "upstream_sha256": "0f5e9598b1ab87a7f93a95faf6e3e49d1d6656e8c9f42c34c17825767e3da6e6",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSResiduePrime.lean",
+      "local_sha256": "a0dbc2f3866df7c2085b4b6b68daa9748a9178bdbe019ce5ce69abaf6c6d6587",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSResidueCoordinates",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSResidueCoordinates",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSResidueCoordinates.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSResidueCoordinates.lean",
+      "upstream_git_blob": "9448d417d5d935228263148a72cdf083ac282cf1",
+      "upstream_sha256": "99d99907c95b86c3cb5f650dc51396ec9c290f5a8046e01337d1a8e1222cf65d",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSResidueCoordinates.lean",
+      "local_sha256": "848f21c4caa9d112fddb8a38b4b1e9f2789fdf0b19a64423882aa0e9d5ff2d69",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSQuaternion",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSQuaternion",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSQuaternion.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSQuaternion.lean",
+      "upstream_git_blob": "8189a82dd348c6ef241b1a43c71dedd2ebf892bc",
+      "upstream_sha256": "899808607a71317009061fb5ab2d9660406c07888362c07a6cfa0579cd5b572c",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSQuaternion.lean",
+      "local_sha256": "3fcb72b73b6285ea84d4c8f7a8e66a828fd8945bd5aedc6fa208edec68cba411",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSQuaternionShell",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSQuaternionShell",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSQuaternionShell.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSQuaternionShell.lean",
+      "upstream_git_blob": "cd287fa918707b7e15953f1fac2611191c123a7f",
+      "upstream_sha256": "b6cc3836af3cee7341ee012cc6e1a7d534b188a867010173cdd1eb0d0db9aa8b",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSQuaternionShell.lean",
+      "local_sha256": "8c76fb753b55ea50818a1fad2e93543a6b32d1447884191e1ae10905041d3800",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSQuaternionCount",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSQuaternionCount",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSQuaternionCount.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSQuaternionCount.lean",
+      "upstream_git_blob": "0609cf89120b06844900f8a807cdfb96ac924080",
+      "upstream_sha256": "63ed589f16fb6366636b584538406e448e42c96f9df6a795d1344a2fd6b3537b",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSQuaternionCount.lean",
+      "local_sha256": "e7f904bf2f1cecbebc141ce021db0637ffb64652d825cdeb21b1240673c4375b",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.FourSquareTheta",
+      "upstream_module": "QEC.Coding.ExpanderCodes.FourSquareTheta",
+      "upstream_path": "QEC/Coding/ExpanderCodes/FourSquareTheta.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/FourSquareTheta.lean",
+      "upstream_git_blob": "3953f5df13570842862e6c8c5f35e4d09b8fa268",
+      "upstream_sha256": "2fcd1575a8d7d5a56cfc6cf652dba2c02f07b576cdfee0bf7d4101f971692d40",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/FourSquareTheta.lean",
+      "local_sha256": "35b12eaa9f1e0a570bb1662ec4cf015940bcd147533c2604fec75349618d7d79",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSTraceQuadraticForm",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSTraceQuadraticForm",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSTraceQuadraticForm.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSTraceQuadraticForm.lean",
+      "upstream_git_blob": "35036cf6abc1074b2b51f93dffff5dcae2f23aec",
+      "upstream_sha256": "2d787e886c15d721f7fe9bc1d85edb95e8d0bc638954bb044f63725bb02ac856",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSTraceQuadraticForm.lean",
+      "local_sha256": "c0c535356b791151560a2e4680fef519a7694af40dfa750509285857e3c2ba07",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSTraceTheta",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSTraceTheta",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSTraceTheta.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSTraceTheta.lean",
+      "upstream_git_blob": "fb77aa5ca2168bdeceb9ecef3b8c8228a462aefc",
+      "upstream_sha256": "17f2c9aa8871757c0cea5e29b1af3ed6bf87f1d5d90ae7d8ff245976f42db562",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSTraceTheta.lean",
+      "local_sha256": "3241f203d4bf5d6a2c102f663cc7976764f1a21b65687175c0d20e7b42767d33",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSAnalyticTheta",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSAnalyticTheta",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSAnalyticTheta.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSAnalyticTheta.lean",
+      "upstream_git_blob": "c3178338e3c7cb2d86f3c220b09b384214cb7bf5",
+      "upstream_sha256": "cf1aa20eeaf0269ac0ec75811b9a1a0a847e1e1f68391b8d6443bcf5ac6cccc0",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSAnalyticTheta.lean",
+      "local_sha256": "549f4016efc20c82a3f5883d03884f0014aebc729541e9ab853dcc51f1f82543",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSThetaS",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSThetaS",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSThetaS.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSThetaS.lean",
+      "upstream_git_blob": "91404f91f7402231b7918774010fbe6b3035e80c",
+      "upstream_sha256": "f7098e4b927cec1eb81f2244667ff2e9fa1c414cecc53bd1719618056898d019",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSThetaS.lean",
+      "local_sha256": "2fac63cb7fef05ffa7737ba3e0f172b86b41d3af93505bbae02b69d34779ed7a",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSThetaCharacteristics",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSThetaCharacteristics",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSThetaCharacteristics.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSThetaCharacteristics.lean",
+      "upstream_git_blob": "dc4997ba4f57e820f981b8c0c93037bceac12307",
+      "upstream_sha256": "1211bc09aab6eebf937d45cfefbd9e46e1dcfc43b7971eeea85ef5d7879e4747",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSThetaCharacteristics.lean",
+      "local_sha256": "7fc82fcf306ac5bce18a2d50186ebbb74c269b4212b791f77222a651df162bbd",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSThetaFourier",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSThetaFourier",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSThetaFourier.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSThetaFourier.lean",
+      "upstream_git_blob": "57904a89a3498992d93113f9a4042542b56359cf",
+      "upstream_sha256": "5bc783f98106b31ffca7f2dc214535832ace8767d29a2b9984643a45fbe42dd7",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSThetaFourier.lean",
+      "local_sha256": "8a3d2acb0992c273194d365e0676ca64264daa9dce82f2d15ecc40d7280e5d2d",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSGaussSquare",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSGaussSquare",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSGaussSquare.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSGaussSquare.lean",
+      "upstream_git_blob": "637b58df8f426bfc547e6e981c83d6fa1ba92139",
+      "upstream_sha256": "f7b0109a644c12460b849d0e6e068a51d43d9bfe1d73283fad383497dd19c7ec",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSGaussSquare.lean",
+      "local_sha256": "964fb0c689fa8cafbed423893982523325bc841e00836b0ffbe4d231581af9b0",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSGaussEvaluation",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSGaussEvaluation",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSGaussEvaluation.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSGaussEvaluation.lean",
+      "upstream_git_blob": "b78924d4282efbf69298b26bbd6a5877dba0a639",
+      "upstream_sha256": "cb3a393e0f4fe5c46b6b7996530043f0d7ace9296ca4759783828c3615e458a3",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSGaussEvaluation.lean",
+      "local_sha256": "97e43b3ee0b4afea6c688fc35725fdae6cad8a51fcc47584211abfbc0b7788c0",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSQuadraticEisensteinSeries",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSQuadraticEisensteinSeries",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSQuadraticEisensteinSeries.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSQuadraticEisensteinSeries.lean",
+      "upstream_git_blob": "54700db662565ee4612cb9f49778d3f2b44ee48c",
+      "upstream_sha256": "4a26db3f858ee92e0aea67d470805995ca92e9665b03698351540a2df517e317",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSQuadraticEisensteinSeries.lean",
+      "local_sha256": "0a70971bbc39cdec9269f31eae11608e083544f3ea6153dd4dc369539b2ebdf4",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSQuadraticEisensteinModularForm",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSQuadraticEisensteinModularForm",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSQuadraticEisensteinModularForm.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSQuadraticEisensteinModularForm.lean",
+      "upstream_git_blob": "f59d17e2eff34a6971b3964805b36169357ff72c",
+      "upstream_sha256": "8056fa2081337f6208f2c190350b2983b060bc5d6b06d70b5c7c4f0c5a5cf60d",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSQuadraticEisensteinModularForm.lean",
+      "local_sha256": "ed083423c0c1630a84dcf2e1c6b3b23731fbfbb81a118d4ae9d91044a45a6bbf",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained.",
+        "Compatibility only: supply Real.pi_nonneg to one simp call; current mathlib otherwise leaves 0 <= pi. No statement change."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSQuadraticEisensteinCusps",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSQuadraticEisensteinCusps",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSQuadraticEisensteinCusps.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSQuadraticEisensteinCusps.lean",
+      "upstream_git_blob": "605a0a7ec5475a3bc9941c81fa51ec0d1f264482",
+      "upstream_sha256": "df5b60c47bcd8c5d6354cf2e3ad8feb73b37feef6ac617578b37f9908c07effb",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSQuadraticEisensteinCusps.lean",
+      "local_sha256": "3dab88b1f9051afae2d2ee5ea79611b079fd912a9990e8bac6650c1684da3b5f",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSQuadraticEisensteinCuspGeneral",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSQuadraticEisensteinCuspGeneral",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSQuadraticEisensteinCuspGeneral.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSQuadraticEisensteinCuspGeneral.lean",
+      "upstream_git_blob": "9f76e3267bd21c5d7e84456a11a22f5d51c94ea1",
+      "upstream_sha256": "166c9d96763cf91e700325518d0e361bffc4f4abfba20b7ca74930d21d76f368",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSQuadraticEisensteinCuspGeneral.lean",
+      "local_sha256": "caf9e329b0221a9d313489e8452d40c562e7fe9052f81a6dd7f4ce19a9d69973",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSChi4Eisenstein",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSChi4Eisenstein",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSChi4Eisenstein.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSChi4Eisenstein.lean",
+      "upstream_git_blob": "6fc3ad0f93c53a2cdbcaac9c22cf436497c889a8",
+      "upstream_sha256": "a6592916c5d534a3a3fc9129bac850628c7c3f3c6c361568008827c99f9aaedd",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSChi4Eisenstein.lean",
+      "local_sha256": "4c7613cf2b87e4dcc0a9b480847edccef2ce1bb79bc5cb19c3c372290dabe8de",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSIteratedEisenstein",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSIteratedEisenstein",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSIteratedEisenstein.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSIteratedEisenstein.lean",
+      "upstream_git_blob": "8394c45f43a91459733245fb4637400b357bcaf6",
+      "upstream_sha256": "1b8d9d75f4ba1751d86185995bad0947025cf79fe6a07a9c4abb67671c1754aa",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSIteratedEisenstein.lean",
+      "local_sha256": "e89518852d6a96e957b1246564f6c00995bcb3fd6929c126217374ee0ace7b05",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSEisensteinDifference",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSEisensteinDifference",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSEisensteinDifference.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSEisensteinDifference.lean",
+      "upstream_git_blob": "321ab34e9ea26d07e594c9b762ec83ae32a91276",
+      "upstream_sha256": "71873dd68ea1e6554223da9154c8bfb4bdb5a7d9f0a9138e45e45cecbd8f728b",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSEisensteinDifference.lean",
+      "local_sha256": "0386c9fbe7582cf4463359a9ba9976f2b9e367aeb006a11e9dcbaf8709297726",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSModularDilation",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSModularDilation",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSModularDilation.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSModularDilation.lean",
+      "upstream_git_blob": "932169cc63e57b156950836be5b0d49461280f5d",
+      "upstream_sha256": "982cb019d01a24d162b62f123e18ed40a930cb53106f08e245421c573f6037f3",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSModularDilation.lean",
+      "local_sha256": "86f9008e4e5d682381faf23db70dedd378895b3c5a4451a5eb6ad098877e6b40",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSCharacterEisensteinCusps",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSCharacterEisensteinCusps",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSCharacterEisensteinCusps.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSCharacterEisensteinCusps.lean",
+      "upstream_git_blob": "28eb6653c86510156dd930011d1ef6b037a1deea",
+      "upstream_sha256": "da18e5410aee20277262dfa0c4e081cd750080114f74f67ecb327821fdd36237",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSCharacterEisensteinCusps.lean",
+      "local_sha256": "b0d053b006a8d48c67f5eb39c8c515a49e0f09422d6fdf0349176a3387128cca",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSCharacterEisensteinDilation",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSCharacterEisensteinDilation",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSCharacterEisensteinDilation.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSCharacterEisensteinDilation.lean",
+      "upstream_git_blob": "bee6d21e719b757c928dfa839ad193253ea2ba4d",
+      "upstream_sha256": "5a45634d173ade301c56140371ca9bd70c335bf1fad7288d08628f1c74a5301e",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSCharacterEisensteinDilation.lean",
+      "local_sha256": "c77eee65f52f8e07778ec4f8af61084deb1463c380ed2231bb9730b6c534ed8e",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSThetaEisensteinCorrection",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSThetaEisensteinCorrection",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSThetaEisensteinCorrection.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSThetaEisensteinCorrection.lean",
+      "upstream_git_blob": "9253caf5194507830c60c3c876fd24a94e1a5427",
+      "upstream_sha256": "75c166513c911b7f982140e47ec64d1b17b836fab284bcf9e38706779cbb88f9",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSThetaEisensteinCorrection.lean",
+      "local_sha256": "0983f118b4739e284349fbc37537d963a96259ac873ca12e13b5b1209c8a452f",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSThetaCusps",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSThetaCusps",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSThetaCusps.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSThetaCusps.lean",
+      "upstream_git_blob": "63007ce9f74bfc1fe618d0f5c35967a26a257ca2",
+      "upstream_sha256": "90e8fb7bb64c35c80230492ec59eb12d9b7777def7cab7c2093f2c63ddbb8db1",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSThetaCusps.lean",
+      "local_sha256": "ded806153c24842a73d18ecd20b2b2d6a840608dc6b76f3ec7aa367351c6f808",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSThetaGaussScalar",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSThetaGaussScalar",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSThetaGaussScalar.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSThetaGaussScalar.lean",
+      "upstream_git_blob": "36db733d94e8416c70449a56920796e29edc15e8",
+      "upstream_sha256": "8fa138f7eacb257e372ad9d24d3b8e3578817f8a0386992886abd2dc988ccf6d",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSThetaGaussScalar.lean",
+      "local_sha256": "b179d6bd568599e5d6ae73e3661b729f16ec188e58e939b3dbaff69f94cd1723",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSThetaGaussFourthReduction",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSThetaGaussFourthReduction",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSThetaGaussFourthReduction.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSThetaGaussFourthReduction.lean",
+      "upstream_git_blob": "398ebeb948d9c0289f87ce1a55b69b5832952575",
+      "upstream_sha256": "89d820a14d5d505f18970a2b20573cabbcb6db9c89de8591985463851b5a5ad9",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSThetaGaussFourthReduction.lean",
+      "local_sha256": "cf4b9d081cdd719ca9b77f6f89bf0e32374ca84168521b19e0db3aed4608eeeb",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSThetaModularForm",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSThetaModularForm",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSThetaModularForm.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSThetaModularForm.lean",
+      "upstream_git_blob": "3b4eda7dbff5415931c197e9300a0e21dcf20c2a",
+      "upstream_sha256": "5c2c144f05e2c0a2c7db4222d1664a1028e4460ff44b971df65e732d65855308",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSThetaModularForm.lean",
+      "local_sha256": "f997054e640da0b79359e342d30742fc922a1afc167252598371ebfba167d92d",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSThetaCuspLocalFactors",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSThetaCuspLocalFactors",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSThetaCuspLocalFactors.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSThetaCuspLocalFactors.lean",
+      "upstream_git_blob": "dcb88226e0fb7fcd6541a08ff90cabf20398ade2",
+      "upstream_sha256": "2726875f49015c4cd379c31d8a9dff6af66197d59e910decdb7b71a904fbe8d9",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSThetaCuspLocalFactors.lean",
+      "local_sha256": "8d7c4a89a84bef59c1166783d887257a9d77ff7c4787e29e6f77f46cd368c2a9",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSThetaEisensteinCusps",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSThetaEisensteinCusps",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSThetaEisensteinCusps.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSThetaEisensteinCusps.lean",
+      "upstream_git_blob": "3864ab1acc179886ce19e764a2a24e9683553a74",
+      "upstream_sha256": "3167c2715540164e76400b0e858f35a2c5efdcd18a8de3b56efa08c7c1b2f3f2",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSThetaEisensteinCusps.lean",
+      "local_sha256": "f15c64ec79464353b23a2b07f1bcb866933bd3f56a6432d96b4a893b156caa26",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSThetaCuspFactorization",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSThetaCuspFactorization",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSThetaCuspFactorization.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSThetaCuspFactorization.lean",
+      "upstream_git_blob": "967feccc1ee95ba71b0153f4e6b5ef6a1a69779c",
+      "upstream_sha256": "36e2c3b69112c980916257bbbea863744f62d3943226e0c094b8c1036bbd8d83",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSThetaCuspFactorization.lean",
+      "local_sha256": "92487b81adfba9059c9731841f4b63aa6b8adec9be6111c95f31f24e14a50ebd",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained."
+      ]
+    },
+    {
+      "module": "IntervalsTuran.OriginalProof.Vendor.QECertTheta.LPSThetaCuspidalRemainder",
+      "upstream_module": "QEC.Coding.ExpanderCodes.LPSThetaCuspidalRemainder",
+      "upstream_path": "QEC/Coding/ExpanderCodes/LPSThetaCuspidalRemainder.lean",
+      "upstream_url": "https://github.com/QudeLeap/Lean-QECert/blob/c0ff74952c65b48e2ba5430fc4dfa4459d120440/QEC/Coding/ExpanderCodes/LPSThetaCuspidalRemainder.lean",
+      "upstream_git_blob": "84fa8fec0e435c7017b3bcbe50cea8a8cb91a1f0",
+      "upstream_sha256": "a25dab44230000f3545937f02de8cf3ac9560005203aa1328f09818f4d09abc0",
+      "local_path": "IntervalsTuran/OriginalProof/Vendor/QECertTheta/LPSThetaCuspidalRemainder.lean",
+      "local_sha256": "d26a4bbb77c162bcb4a89b9e604f42eba395e659479a7d3c77001c1a1348525f",
+      "changes": [
+        "Added module, public imports, exposed public section, source attribution and Apache notice.",
+        "Changed internal import paths to IntervalsTuran.OriginalProof.Vendor.QECertTheta; original namespaces retained.",
+        "Kept declarations through coeff_qExpansion_lpsThetaCuspidalRemainder_even_power; omitted later QEC graph/cardinality/centered-residual declarations and their unused import; narrowed module documentation."
+      ]
+    }
+  ],
+  "license_sha256": "e9349497d7989d39cb0ce364c6abe20c45e6331d5585f6db31537c08fd0977eb",
+  "module_count": 34
+}

@@ -1,0 +1,12 @@
+Direct proof dependency: IntervalsTuran.OriginalProof.Section2.LPS.sequenceCuspHeckeEigenvalueBound uses IntervalsTuran.OriginalProof.Section2.GeneralLPS.weightTwoHeckeBound
+Transitive axioms: IntervalsTuran.OriginalProof.Section2.LPS.sequenceCuspHeckeEigenvalueBound [propext,
+ Classical.choice,
+ Quot.sound]
+Direct proof dependency: IntervalsTuran.OriginalProof.main_theorem uses IntervalsTuran.OriginalProof.main_theorem_of_lps_cusp_hecke_eigenvalue_bound
+Direct proof dependency: IntervalsTuran.OriginalProof.main_theorem uses IntervalsTuran.OriginalProof.Section2.LPS.sequenceCuspHeckeEigenvalueBound
+Transitive axioms: IntervalsTuran.OriginalProof.main_theorem [propext, Classical.choice, Quot.sound]
+Direct proof dependency: IntervalsTuran.OriginalProof.ordinary_density_terminal_interval uses IntervalsTuran.OriginalProof.ordinary_density_terminal_interval_of_lps_cusp_hecke_eigenvalue_bound
+Direct proof dependency: IntervalsTuran.OriginalProof.ordinary_density_terminal_interval uses IntervalsTuran.OriginalProof.Section2.LPS.sequenceCuspHeckeEigenvalueBound
+Transitive axioms: IntervalsTuran.OriginalProof.ordinary_density_terminal_interval [propext,
+ Classical.choice,
+ Quot.sound]

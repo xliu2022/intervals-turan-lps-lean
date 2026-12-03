@@ -1,0 +1,187 @@
+{
+  "repository": "https://github.com/TianyiPeng/fermats-last-theorem",
+  "commit": "9e5f05a13048588eeef806e16f4cb2161801bc8a",
+  "upstream_toolchain": "leanprover/lean4:v4.33.1",
+  "upstream_mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "port_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "port_mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "source_segments": [
+    {
+      "source_path": "Definitions/Def_FLTPrelim_Ramification.lean",
+      "source_sha256": "2316e21cc68b2b5737dc40bc99aef5bcc03cb7d0a971b1f017235debb28fb1da",
+      "source_lines_inclusive": [
+        10,
+        18
+      ],
+      "source_segment_sha256": "63676f82e7eec66eab296a64750bcba49b4a22824bb9222747932263cdf5d03e",
+      "extracted_segment_sha256": "63676f82e7eec66eab296a64750bcba49b4a22824bb9222747932263cdf5d03e",
+      "removed_reactivate_commands": false
+    },
+    {
+      "source_path": "Definitions/Def_EllipticCurve_FrobeniusTrace.lean",
+      "source_sha256": "1cc42c05b68c6513dbf53f6ece3dbaed0794191525ecb74caa60f90cb84c8be4",
+      "source_lines_inclusive": [
+        47,
+        64
+      ],
+      "source_segment_sha256": "bed57080ff53feb619528b6037486b2e5208ebd972342842a9b27fdeb536531a",
+      "extracted_segment_sha256": "bed57080ff53feb619528b6037486b2e5208ebd972342842a9b27fdeb536531a",
+      "removed_reactivate_commands": false
+    },
+    {
+      "source_path": "P2M/Sol/S_ValuationSubring_exists_integral_mul_eq_of_liesOverPrime.lean",
+      "source_sha256": "0f6b07012f969e608ebdde0017691744347d808dbbf77b844508f524f498bcba",
+      "source_lines_inclusive": [
+        11,
+        184
+      ],
+      "source_segment_sha256": "5d1692bebf511abc4f0c43e9b178db86ebec17b3028bb3acaf1db5ce81e09ecd",
+      "extracted_segment_sha256": "5d1692bebf511abc4f0c43e9b178db86ebec17b3028bb3acaf1db5ce81e09ecd",
+      "removed_reactivate_commands": false
+    },
+    {
+      "source_path": "P2M/Sol/S_ValuationSubring_exists_isFrobeniusAt_of_liesOverPrime.lean",
+      "source_sha256": "a75bbf417fc64c3a6c8f77f067b091d9605acaa6f01cfc6b8b809d535ea7143e",
+      "source_lines_inclusive": [
+        5,
+        314
+      ],
+      "source_segment_sha256": "8195349f6c5d98e5b9f5cb783ba3a771a075c4b150e55d1dd6f1d895e92f5826",
+      "extracted_segment_sha256": "94cd599c5625cb70a3fc4f1c2a683ef5c831999165643f576810b140ec63fe39",
+      "removed_reactivate_commands": true
+    },
+    {
+      "source_path": "P2M/Sol/S_ValuationSubring_exists_isFrobeniusAt_rat.lean",
+      "source_sha256": "38afb49f500c39a6ee0c8ba040f0bf7723e1e2a98194547f38d1e5f459ccf811",
+      "source_lines_inclusive": [
+        3,
+        30
+      ],
+      "source_segment_sha256": "63b2d08633f94f1dac0b2a07632b5c1df34ba9ce8aface71755f61f5b2554543",
+      "extracted_segment_sha256": "63b2d08633f94f1dac0b2a07632b5c1df34ba9ce8aface71755f61f5b2554543",
+      "removed_reactivate_commands": false
+    },
+    {
+      "source_path": "P2M/Sol/S_ValuationSubring_exists_root_mem_of_monic.lean",
+      "source_sha256": "9d16e0a46873d0f05265b175bb55eae3407ec683eb2c24fa7290fbbfe269a2d5",
+      "source_lines_inclusive": [
+        4,
+        23
+      ],
+      "source_segment_sha256": "0326af63a2ee45e56f1cc5fef4e15117237ae06ad09f5833f04b87b515ef301f",
+      "extracted_segment_sha256": "0326af63a2ee45e56f1cc5fef4e15117237ae06ad09f5833f04b87b515ef301f",
+      "removed_reactivate_commands": false
+    },
+    {
+      "source_path": "P2M/Sol/S_ValuationSubring_isAlgClosed_residueField.lean",
+      "source_sha256": "043748dddc203657628be625798f4fdb39f91227903cde32ab33d36f75d53273",
+      "source_lines_inclusive": [
+        6,
+        30
+      ],
+      "source_segment_sha256": "5fbdfb119b136da4fa580f6a82b2400ad447c6619c8790b49447b978f9877a68",
+      "extracted_segment_sha256": "5fbdfb119b136da4fa580f6a82b2400ad447c6619c8790b49447b978f9877a68",
+      "removed_reactivate_commands": false
+    },
+    {
+      "source_path": "P2M/Sol/S_ValuationSubring_charP_residueField_of_liesOverPrime.lean",
+      "source_sha256": "2a377cc5997bd972132034e1a5114b3d6c275b4914190cfbaa9a1390057bbf13",
+      "source_lines_inclusive": [
+        20,
+        37
+      ],
+      "source_segment_sha256": "9f5807660b4e490e5529ef6517609ff16fe68a2a8f41d76f892971ac4eefdda8",
+      "extracted_segment_sha256": "9f5807660b4e490e5529ef6517609ff16fe68a2a8f41d76f892971ac4eefdda8",
+      "removed_reactivate_commands": false
+    }
+  ],
+  "initial_transformations": [
+    "Split actual LiesOverPrime and IsFrobeniusAt definitions from unrelated Frey/elliptic-curve declarations.",
+    "Retained proof sources in their original namespaces; removed all P2M imports and two p2m_reactivate commands.",
+    "Exposed original public theorem statements by ordinary direct proof application.",
+    "Replaced broad/unrelated imports by named Mathlib prerequisites; added module/public export syntax and source notices."
+  ],
+  "does_not_claim_original_pin_closure_build": true,
+  "current_pin_build_status": "passed",
+  "baseline_files": {
+    "Basic.lean": "ac14473d95ec406001ac229910e72532bffbf3c6c1bfac575ca1db5484dfac83",
+    "IntegralRepresentation.lean": "180a111c4d4262e41afb6362e47673d7297e3f936aa6ee4dce540eab72a24f17",
+    "Frobenius.lean": "0132f141345a50539d6942504b586ec803d346d57f8150264dd6efc1ab7bb521",
+    "ResidueField.lean": "86727eb467d068cb0a022880a75db84bfce6cbeb8d61b4e13b72025d5c3597e6"
+  },
+  "api_migration_patch": "port-api.patch",
+  "api_migration_patch_sha256": "4def02048e964e06c429eeaff62692b97d4c2701e1f25884f315c73bec89568c",
+  "proof_changes": [
+    {
+      "source_path": "P2M/Sol/S_ValuationSubring_exists_isFrobeniusAt_rat.lean",
+      "declaration": "P2MW.S_ValuationSubring_exists_isFrobeniusAt_rat.solution",
+      "change": "Inserted `change (\u2113 : \u2124) \u2208 \ud835\udd14.under \u2124` before rewriting with h\ud835\udd14. The current Mathlib ideal-over theorem states the contraction using Ideal.under, definitionally the original Ideal.comap expression.",
+      "new_assumptions": false,
+      "type_changed": false
+    }
+  ],
+  "preservation": {
+    "LiesOverPrime_definition_body": "unchanged",
+    "IsFrobeniusAt_definition_and_lemmas": "unchanged",
+    "integral_representation_proof_source": "unchanged after import header removal",
+    "given_place_frobenius_lift_proof_source": "unchanged except removal of two p2m_reactivate commands outside proof bodies",
+    "simultaneous_place_and_frobenius_proof_source": "one explicit definitional change, recorded in port-api.patch",
+    "monic_root_and_residue_algebraic_closedness_proofs": "unchanged",
+    "residue_characteristic_proof": "unchanged"
+  },
+  "public_interfaces": [
+    {
+      "declaration": "ValuationSubring.exists_integral_mul_eq_of_liesOverPrime",
+      "source_path": "Theorems/Thm_ValuationSubring_exists_integral_mul_eq_of_liesOverPrime.lean",
+      "source_sha256": "8d43cbd844a1fbef8e1eb915bc4bb43e11f0fceb7de537016143d777124dfbcb"
+    },
+    {
+      "declaration": "ValuationSubring.exists_isFrobeniusAt_of_liesOverPrime",
+      "source_path": "Theorems/Thm_ValuationSubring_exists_isFrobeniusAt_of_liesOverPrime.lean",
+      "source_sha256": "da557a40420a44e7c02eaebd38de9258636a4958d726b33e2055bf85ae0d1742"
+    },
+    {
+      "declaration": "ValuationSubring.exists_isFrobeniusAt_rat",
+      "source_path": "Theorems/Thm_ValuationSubring_exists_isFrobeniusAt_rat.lean",
+      "source_sha256": "d94a930c7c642876c236de34b6f77d09b431d69f7f61d833c9d727f611f9e551"
+    },
+    {
+      "declaration": "ValuationSubring.exists_root_mem_of_monic",
+      "source_path": "Theorems/Thm_ValuationSubring_exists_root_mem_of_monic.lean",
+      "source_sha256": "5dfc08639abf4de93beb398dc2843d6dffc7e9df4ba9ff41c3606234bb5fa78f"
+    },
+    {
+      "declaration": "ValuationSubring.isAlgClosed_residueField",
+      "source_path": "Theorems/Thm_ValuationSubring_isAlgClosed_residueField.lean",
+      "source_sha256": "82d1e74a0ae7a5d4633e0432595eac044a9c71a635afa7d6924b7e47aca25f6f"
+    },
+    {
+      "declaration": "ValuationSubring.charP_residueField_of_liesOverPrime",
+      "source_path": "Theorems/Thm_ValuationSubring_charP_residueField_of_liesOverPrime.lean",
+      "source_sha256": "b189eb5e30ee3d6c5c31cc33c21e2935536955027135f1af11505bbfacf19fb6"
+    }
+  ],
+  "port_files": {
+    "Basic.lean": {
+      "sha256": "ac14473d95ec406001ac229910e72532bffbf3c6c1bfac575ca1db5484dfac83",
+      "lines": 47
+    },
+    "IntegralRepresentation.lean": {
+      "sha256": "180a111c4d4262e41afb6362e47673d7297e3f936aa6ee4dce540eab72a24f17",
+      "lines": 208
+    },
+    "Frobenius.lean": {
+      "sha256": "72cc422e3474870f4648367c8f60119779b16805516175713bb2f95eec392ad7",
+      "lines": 374
+    },
+    "ResidueField.lean": {
+      "sha256": "86727eb467d068cb0a022880a75db84bfce6cbeb8d61b4e13b72025d5c3597e6",
+      "lines": 109
+    }
+  },
+  "validation_record": "../../../../../verification/next-v0.5/frobenius-result.json",
+  "checked_on_utc": "2026-11-27T05:49:23.124527+00:00",
+  "current_pin_axiom_audit_status": "passed",
+  "axiom_checked_declarations": 10,
+  "unexpected_axioms": []
+}

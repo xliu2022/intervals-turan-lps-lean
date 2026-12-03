@@ -1,0 +1,77 @@
+/-
+Copyright 2026 Anthropic, PBC. Apache-2.0.
+Source P2M/Sol/S_AlgebraicGeometry_RelEffCartierDiv_exists_supportedIn_of_forall_finset.lean at 9e5f05a13048588eeef806e16f4cb2161801bc8a.
+-/
+module
+public import Mathlib.AlgebraicGeometry.Sites.Representability
+public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
+public import IntervalsTuran.OriginalProof.Vendor.PicardScheme.Definitions.Def_AlgebraicGeometry_RelEffCartierDivSupportedIn
+public import IntervalsTuran.OriginalProof.Vendor.PicardScheme.P2M.Util
+
+@[expose] public section
+set_option maxHeartbeats 4000000
+set_option synthInstance.maxHeartbeats 400000
+set_option backward.isDefEq.respectTransparency.types false
+p2m_native_aliases
+
+namespace P2MW.S_AlgebraicGeometry_RelEffCartierDiv_exists_supportedIn_of_forall_finset
+
+set_option autoImplicit false
+
+universe u
+
+p2m_open "CategoryTheory CategoryTheory.Limits AlgebraicGeometry P2MW.S_AlgebraicGeometry_RelEffCartierDiv_exists_supportedIn_of_forall_finset.AlgebraicGeometry"
+
+namespace AlgebraicGeometry
+p2m_export "AlgebraicGeometry" "Scheme.Opens.range_ι Scheme.Hom Scheme IsAffineOpen Scheme.Opens Scheme.Hom.comp_apply RelEffCartierDiv"
+namespace RelEffCartierDiv
+p2m_export "AlgebraicGeometry.RelEffCartierDiv" "SupportedIn supportedInLocus mem_supportedInLocus_iff supportedIn_pullbackAlong_iff pullbackAlong I isFinite"
+p2m_open "AlgebraicGeometry.RelEffCartierDiv AlgebraicGeometry"
+
+set_option backward.isDefEq.respectTransparency false in
+theorem exists_supportedIn_of_forall_finset_aux
+    {𝒞 S : Scheme.{u}} (f : 𝒞 ⟶ S)
+    (hcov : ∀ (V : S.affineOpens) (F : Finset 𝒞), (∀ x ∈ F, f x ∈ (V : S.Opens)) →
+      ∃ U : 𝒞.Opens, IsAffineOpen U ∧ U ≤ f ⁻¹ᵁ (V : S.Opens) ∧ ∀ x ∈ F, x ∈ U)
+    (r : ℕ) {T : Scheme.{u}} {g : T ⟶ S} (D : RelEffCartierDiv f r g) (t : T) :
+    ∃ (W : T.Opens) (_ : t ∈ W) (V : S.affineOpens) (U : 𝒞.affineOpens)
+      (_ : (U : 𝒞.Opens) ≤ f ⁻¹ᵁ (V : S.Opens)),
+      (D.pullbackAlong W.ι rfl).SupportedIn U := by
+  have := D.isFinite
+
+  let q : D.I.subscheme ⟶ T := D.I.subschemeι ≫ pullback.snd f g
+  have hfib : (q ⁻¹' {t}).Finite := q.finite_preimage_singleton t
+
+  let F : Finset 𝒞 := (hfib.image fun z => pullback.fst f g (D.I.subschemeι z)).toFinset
+  have hF : ∀ x ∈ F, f x = g t := by
+    intro x hx
+    obtain ⟨z, hz, rfl⟩ := (Set.Finite.mem_toFinset _).mp hx
+    have hzt : q z = t := hz
+    rw [← Scheme.Hom.comp_apply, ← Scheme.Hom.comp_apply, pullback.condition,
+      Scheme.Hom.comp_apply, Scheme.Hom.comp_apply]
+    exact congrArg g hzt
+
+  obtain ⟨_, ⟨V, hV, rfl⟩, htV, -⟩ :=
+    S.isBasis_affineOpens.exists_subset_of_mem_open (Set.mem_univ (g t)) isOpen_univ
+  obtain ⟨U, hU, hUV, hFU⟩ := hcov ⟨V, hV⟩ F fun x hx => by
+    change f x ∈ V
+    rw [hF x hx]
+    exact htV
+
+  refine ⟨D.supportedInLocus U, ?_, ⟨V, hV⟩, ⟨U, hU⟩, hUV, ?_⟩
+  · rw [mem_supportedInLocus_iff]
+    intro z hz
+    exact hFU _ ((Set.Finite.mem_toFinset _).mpr ⟨z, hz, rfl⟩)
+  · exact (supportedIn_pullbackAlong_iff _ _ _ _).mpr (by rw [Scheme.Opens.range_ι])
+
+end AlgebraicGeometry.RelEffCartierDiv
+
+theorem solution
+    {𝒞 S : Scheme.{u}} (f : 𝒞 ⟶ S)
+    (hcov : ∀ (V : S.affineOpens) (F : Finset 𝒞), (∀ x ∈ F, f x ∈ (V : S.Opens)) →
+      ∃ U : 𝒞.Opens, IsAffineOpen U ∧ U ≤ f ⁻¹ᵁ (V : S.Opens) ∧ ∀ x ∈ F, x ∈ U)
+    (r : ℕ) {T : Scheme.{u}} {g : T ⟶ S} (D : RelEffCartierDiv f r g) (t : T) :
+    ∃ (W : T.Opens) (_ : t ∈ W) (V : S.affineOpens) (U : 𝒞.affineOpens)
+      (_ : (U : 𝒞.Opens) ≤ f ⁻¹ᵁ (V : S.Opens)),
+      (D.pullbackAlong W.ι rfl).SupportedIn U :=
+  AlgebraicGeometry.RelEffCartierDiv.exists_supportedIn_of_forall_finset_aux f hcov r D t

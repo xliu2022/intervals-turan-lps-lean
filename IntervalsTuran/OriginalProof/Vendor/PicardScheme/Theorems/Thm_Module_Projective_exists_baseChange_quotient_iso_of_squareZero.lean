@@ -1,0 +1,38 @@
+/-
+Copyright 2026 Anthropic, PBC. See retained upstream notices.
+Extraction and adaptations copyright (c) 2026 Xizhi Liu.
+Released under Apache 2.0 license as described in LICENSE.
+Pinned source: Theorems/Thm_Module_Projective_exists_baseChange_quotient_iso_of_squareZero.lean
+TianyiPeng/fermats-last-theorem@9e5f05a13048588eeef806e16f4cb2161801bc8a.
+Mathematical body initially retained verbatim; import paths and visibility adapted.
+-/
+module
+public import Mathlib.RingTheory.Finiteness.Projective
+public import Mathlib.LinearAlgebra.TensorProduct.Quotient
+public import Mathlib.RingTheory.Nakayama
+public import Mathlib.RingTheory.OrzechProperty
+public import Mathlib.Tactic
+public import IntervalsTuran.OriginalProof.Vendor.PicardScheme.P2M.Util
+public import IntervalsTuran.OriginalProof.Vendor.PicardScheme.P2M.Sol.S_Module_Projective_exists_baseChange_quotient_iso_of_squareZero
+
+@[expose] public section
+set_option maxHeartbeats 1200000
+set_option synthInstance.maxHeartbeats 60000
+set_option backward.isDefEq.respectTransparency.types false
+set_option linter.style.haveILetI false
+set_option linter.overlappingInstances false
+
+
+universe u
+
+set_option autoImplicit false
+
+open TensorProduct
+
+theorem Module.Projective.exists_baseChange_quotient_iso_of_squareZero
+    {R : Type u} [CommRing R] (I : Ideal R) (hI : I ^ 2 = ⊥)
+    (P : Type u) [AddCommGroup P] [Module (R ⧸ I) P]
+    [Module.Projective (R ⧸ I) P] [Module.Finite (R ⧸ I) P] :
+    ∃ (P' : Type u) (_ : AddCommGroup P') (_ : Module R P'),
+      Module.Projective R P' ∧ Module.Finite R P' ∧
+      Nonempty (((R ⧸ I) ⊗[R] P') ≃ₗ[R ⧸ I] P) := by p2m_exact_reverting @_root_.P2MW.S_Module_Projective_exists_baseChange_quotient_iso_of_squareZero.solution

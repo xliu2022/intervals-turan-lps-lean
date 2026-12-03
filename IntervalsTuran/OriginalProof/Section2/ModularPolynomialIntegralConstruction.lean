@@ -1,0 +1,204 @@
+/-
+Complete proof adapted from TianyiPeng/fermats-last-theorem at
+9e5f05a13048588eeef806e16f4cb2161801bc8a. Exact source bytes and
+Git blob identity are retained in verification/resume-work/arithmetic/upstream.
+-/
+module
+
+public import IntervalsTuran.OriginalProof.Section2.ModularPolynomialPoleBounds
+public import IntervalsTuran.OriginalProof.Section2.ModularPolynomialIntegralJDescent
+public import Mathlib.Algebra.Polynomial.Lifts
+public import Mathlib.RingTheory.Adjoin.Polynomial.Basic
+public import Mathlib.Tactic
+
+@[expose] public section
+namespace ModularCurve
+end ModularCurve
+set_option maxHeartbeats 2400000
+set_option synthInstance.maxHeartbeats 200000
+namespace IntervalsTuran.OriginalProof.Section2.ModularPolynomialIntegralConstruction.Source.ModularCurve
+end IntervalsTuran.OriginalProof.Section2.ModularPolynomialIntegralConstruction.Source.ModularCurve
+namespace IntervalsTuran.OriginalProof.Section2.ModularPolynomialIntegralConstruction.Source
+open _root_.ModularCurve
+
+noncomputable section
+
+open Polynomial
+
+namespace ModularCurve
+export _root_.ModularCurve (qExpand algebraMap_apply_eq_single jq coeff_jq_pow_self coeff_jq_pow_of_lt jqN evalAtJ ModularPolynomialData PoleOrderLE coeffEmb dedekindPsi_prime)
+open _root_.ModularCurve
+namespace PhiGen
+export _root_.ModularCurve.PhiGen (conj phiProd IntCoeffs PhiGenDescends evalAtJ_injective aeval_jq_intCoeffs_descent)
+open _root_.ModularCurve.PhiGen
+
+private theorem evalAtJ_eq_aeval_map (Q : Polynomial ℤ) :
+    evalAtJ Q = Polynomial.aeval jq (Q.map (Int.castRingHom ℚ)) := by
+  have hcomp : (algebraMap ℚ (LaurentSeries ℚ)).comp (Int.castRingHom ℚ)
+      = algebraMap ℤ (LaurentSeries ℚ) := Subsingleton.elim _ _
+  rw [Polynomial.aeval_def, Polynomial.eval₂_map, hcomp]
+  rfl
+
+private theorem coeff_aeval_jq_neg (P : Polynomial ℚ) {m : ℕ} (hm : P.natDegree ≤ m) :
+    (Polynomial.aeval jq P).coeff (-(m : ℤ)) = P.coeff m := by
+  rw [Polynomial.aeval_def, Polynomial.eval₂_eq_sum_range, HahnSeries.coeff_sum,
+    Finset.sum_eq_single m]
+  · rw [algebraMap_apply_eq_single, HahnSeries.coeff_single_zero_mul, coeff_jq_pow_self,
+      mul_one]
+  · intro i hi hin
+    have hilt : i < m :=
+      lt_of_le_of_ne (le_trans (Nat.lt_succ_iff.mp (Finset.mem_range.mp hi)) hm) hin
+    rw [algebraMap_apply_eq_single, HahnSeries.coeff_single_zero_mul,
+      coeff_jq_pow_of_lt (by omega), mul_zero]
+  · intro hm'
+    rw [algebraMap_apply_eq_single, HahnSeries.coeff_single_zero_mul,
+      Polynomial.coeff_eq_zero_of_natDegree_lt
+        (by simp only [Finset.mem_range, not_lt] at hm'; omega),
+      zero_mul]
+
+theorem natDegree_le_of_poleOrderLE_aeval (P : Polynomial ℚ) {n : ℕ}
+    (hn : PoleOrderLE (Polynomial.aeval jq P) n) : P.natDegree ≤ n := by
+  by_contra h
+  push Not at h
+  have hP : P ≠ 0 := by
+    rintro rfl
+    simp at h
+  have h0 := hn (-(P.natDegree : ℤ)) (by omega)
+  rw [coeff_aeval_jq_neg P le_rfl] at h0
+  exact (Polynomial.leadingCoeff_ne_zero.mpr hP) h0
+
+theorem exists_aeval_jq_eq_of_mem_adjoin {f : LaurentSeries ℚ} (hf : f ∈ Algebra.adjoin ℚ {jq}) {n : ℕ}
+    (hn : PoleOrderLE f n) : ∃ P : Polynomial ℚ, P.natDegree ≤ n ∧ f = Polynomial.aeval jq P := by
+  rw [Algebra.adjoin_singleton_eq_range_aeval] at hf
+  obtain ⟨P, rfl⟩ := hf
+  exact ⟨P, natDegree_le_of_poleOrderLE_aeval P hn, rfl⟩
+
+section Exits
+
+variable {K : Type*} [Field K] [Algebra ℚ K] {ℓ : ℕ} [hℓ : Fact (Nat.Prime ℓ)] {ζ : Kˣ}
+variable {c : ℕ → LaurentSeries ℚ}
+
+namespace PhiGenDescends export _root_.ModularCurve.PhiGen.PhiGenDescends (c_top c_eq_zero poleOrderLE sum_mul_jqN_pow_eq_zero) end PhiGenDescends
+namespace PhiGenDescends
+open scoped ModularCurve.PhiGen.PhiGenDescends in
+
+private theorem _root_.ModularCurve.PhiGen.PhiGenDescends.exists_intPoly (hc : PhiGenDescends ℓ ζ c)
+    (hint : ∀ k, IntCoeffs (c k)) (hmem : ∀ k, c k ∈ Algebra.adjoin ℚ {jq}) (k : ℕ) :
+    ∃ Q : Polynomial ℤ, Q.natDegree ≤ ℓ + 1 ∧ evalAtJ Q = c k := by
+
+  obtain ⟨P, hPdeg, hP⟩ := exists_aeval_jq_eq_of_mem_adjoin (hmem k) (hc.poleOrderLE k)
+
+  have hPint : ∀ n : ℕ, ∃ z : ℤ, P.coeff n = (z : ℚ) :=
+    aeval_jq_intCoeffs_descent P (by rw [← hP]; exact hint k)
+
+  have hlift : P ∈ Polynomial.lifts (Int.castRingHom ℚ) := by
+    rw [Polynomial.lifts_iff_coeff_lifts]
+    intro n
+    obtain ⟨z, hz⟩ := hPint n
+    exact ⟨z, by rw [eq_intCast]; exact hz.symm⟩
+  obtain ⟨Q, hQ⟩ := hlift
+  have hQmap : Q.map (Int.castRingHom ℚ) = P := hQ
+  refine ⟨Q, ?_, ?_⟩
+  · rw [← Polynomial.natDegree_map_eq_of_injective (f := Int.castRingHom ℚ)
+      Int.cast_injective Q, hQmap]
+    exact hPdeg
+  · rw [evalAtJ_eq_aeval_map, hQmap, hP]
+
+end PhiGenDescends
+export _root_.ModularCurve.PhiGen (PhiGenDescends.exists_intPoly)
+end Exits
+
+section Splitting
+
+variable {K : Type*} [Field K] [Algebra ℚ K] {ℓ : ℕ} [hℓ : Fact (Nat.Prime ℓ)]
+variable (ζ : Kˣ) {c : ℕ → LaurentSeries ℚ}
+
+theorem splits_of_coeff_evalAtJ_eq (hc : PhiGenDescends ℓ ζ c)
+    (data : ModularPolynomialData ℓ)
+    (hcoeff : ∀ k, evalAtJ (data.Φ.coeff k) = c k) :
+    data.Φ.map (((coeffEmb K).comp (qExpand ℚ ℓ)).comp evalAtJ) = phiProd ℓ (conj ℓ ζ) := by
+  refine Polynomial.ext fun k => ?_
+  rw [Polynomial.coeff_map, RingHom.comp_apply, RingHom.comp_apply, hcoeff k, hc k]
+
+end Splitting
+
+section StrongExistence
+
+private theorem coeff_sum_C_mul_X_pow (Q : ℕ → Polynomial ℤ) (n m : ℕ) (hm : m < n) :
+    (∑ k ∈ Finset.range n, Polynomial.C (Q k) * Polynomial.X ^ k).coeff m = Q m := by
+  rw [Polynomial.finsetSum_coeff, Finset.sum_eq_single m]
+  · rw [Polynomial.coeff_C_mul, Polynomial.coeff_X_pow, if_pos rfl, mul_one]
+  · intro k _ hk
+    rw [Polynomial.coeff_C_mul, Polynomial.coeff_X_pow, if_neg (Ne.symm hk), mul_zero]
+  · intro hm'
+    exact absurd (Finset.mem_range.mpr hm) hm'
+
+variable {K : Type*} [Field K] [Algebra ℚ K] {ℓ : ℕ} [hℓ : Fact (Nat.Prime ℓ)] {ζ : Kˣ}
+variable {c : ℕ → LaurentSeries ℚ}
+
+private theorem exists_modularPolynomialData_coeff_eq (hc : PhiGenDescends ℓ ζ c)
+    (hint : ∀ k, IntCoeffs (c k)) (hmem : ∀ k, c k ∈ Algebra.adjoin ℚ {jq}) :
+    ∃ data : ModularPolynomialData ℓ, ∀ k, evalAtJ (data.Φ.coeff k) = c k := by
+
+  choose Q hQdeg hQeval using hc.exists_intPoly hint hmem
+
+  have hQtop : Q (ℓ + 1) = 1 := by
+    refine evalAtJ_injective ?_
+    rw [hQeval (ℓ + 1), hc.c_top, map_one]
+
+  set Φ : Polynomial (Polynomial ℤ) :=
+    ∑ k ∈ Finset.range (ℓ + 2), Polynomial.C (Q k) * Polynomial.X ^ k with hΦ
+
+  have hΦtop : Φ.coeff (ℓ + 1) = 1 := by
+    rw [hΦ, coeff_sum_C_mul_X_pow Q (ℓ + 2) (ℓ + 1) (by omega), hQtop]
+
+  have hΦdeg_le : Φ.natDegree ≤ ℓ + 1 := by
+    rw [hΦ]
+    refine Polynomial.natDegree_sum_le_of_forall_le _ _ fun k hk => ?_
+    refine le_trans (Polynomial.natDegree_C_mul_le _ _) ?_
+    rw [Polynomial.natDegree_X_pow]
+    exact Nat.lt_succ_iff.mp (Finset.mem_range.mp hk)
+  have hΦdeg : Φ.natDegree = ℓ + 1 :=
+    le_antisymm hΦdeg_le
+      (Polynomial.le_natDegree_of_ne_zero (by rw [hΦtop]; exact one_ne_zero))
+
+  have hΦcoeff : ∀ k, evalAtJ (Φ.coeff k) = c k := by
+    intro k
+    by_cases hk : k < ℓ + 2
+    · rw [hΦ, coeff_sum_C_mul_X_pow Q (ℓ + 2) k hk, hQeval k]
+    · rw [Polynomial.coeff_eq_zero_of_natDegree_lt (by omega : Φ.natDegree < k), map_zero,
+        hc.c_eq_zero (by omega : ℓ + 1 < k)]
+
+  refine ⟨⟨Φ, ?_, ?_, ?_⟩, hΦcoeff⟩
+  ·
+    show Φ.coeff Φ.natDegree = 1
+    rw [hΦdeg]
+    exact hΦtop
+  ·
+    rw [hΦdeg, dedekindPsi_prime ℓ]
+  ·
+    rw [Polynomial.eval₂_eq_sum_range' evalAtJ (n := ℓ + 2) (by rw [hΦdeg]; omega) (jqN ℓ)]
+    have hterm : ∀ k ∈ Finset.range (ℓ + 2),
+        evalAtJ (Φ.coeff k) * (jqN ℓ) ^ k = c k * (jqN ℓ) ^ k := by
+      intro k _
+      rw [hΦcoeff k]
+    rw [Finset.sum_congr rfl hterm]
+    exact hc.sum_mul_jqN_pow_eq_zero
+
+end StrongExistence
+
+end PhiGen
+end ModularCurve
+
+end
+
+open _root_.ModularCurve _root_.IntervalsTuran.OriginalProof.Section2.ModularPolynomialIntegralConstruction.Source.ModularCurve _root_.ModularCurve.PhiGen _root_.IntervalsTuran.OriginalProof.Section2.ModularPolynomialIntegralConstruction.Source.ModularCurve.PhiGen in
+
+theorem sourceTheorem {K : Type*} [Field K] [Algebra ℚ K] {ℓ : ℕ} [hℓ : Fact (Nat.Prime ℓ)] {ζ : Kˣ} {c : ℕ → LaurentSeries ℚ} (hc : PhiGenDescends ℓ ζ c) (hint : ∀ k, IntCoeffs (c k)) (hmem : ∀ k, c k ∈ Algebra.adjoin ℚ {jq}) : ∃ data : ModularPolynomialData ℓ, ∀ k, evalAtJ (data.Φ.coeff k) = c k :=
+  ModularCurve.PhiGen.exists_modularPolynomialData_coeff_eq hc hint hmem
+
+#print axioms sourceTheorem
+
+alias _root_.ModularCurve.PhiGen.exists_modularPolynomialData_coeff_eq := sourceTheorem
+#print axioms _root_.ModularCurve.PhiGen.exists_modularPolynomialData_coeff_eq
+

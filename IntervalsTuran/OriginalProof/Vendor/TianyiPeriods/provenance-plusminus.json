@@ -1,0 +1,154 @@
+{
+  "repository": "https://github.com/TianyiPeng/fermats-last-theorem",
+  "commit": "9e5f05a13048588eeef806e16f4cb2161801bc8a",
+  "upstream_toolchain": "leanprover/lean4:v4.33.1",
+  "upstream_mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "port_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "port_mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "destination": "ParabolicPlusMinus.lean",
+  "destination_sha256": "6d49a2d32e8d8d2f1fcadcd4256c9dae9c8069a658479017326bcec605768969",
+  "destination_bytes": 9027,
+  "destination_lines": 198,
+  "status": "passed",
+  "source_files": [
+    {
+      "source_path": "P2M/Sol/S_ModularCurve_Period_existsUnique_isParabolicHom_sup_zpowers_neg_one_apply_eq.lean",
+      "source_sha256": "6e5cfb4135da448a90b56067ade4c674cc31bb2256970e54c5fb95089b0dbc33",
+      "source_lines": 169,
+      "source_bytes": 7770,
+      "retained_as": "upstream/S_ModularCurve_Period_existsUnique_isParabolicHom_sup_zpowers_neg_one_apply_eq.lean.txt",
+      "matches_pinned_archive_audit": true
+    },
+    {
+      "source_path": "Theorems/Thm_ModularCurve_Period_existsUnique_isParabolicHom_sup_zpowers_neg_one_apply_eq.lean",
+      "source_sha256": "e4b9973fd3fa5edcef7c36f53699b52114d3ddac1a8f05a2afb2377e5e1255bf",
+      "source_lines": 15,
+      "source_bytes": 870,
+      "retained_as": "upstream/Thm_ModularCurve_Period_existsUnique_isParabolicHom_sup_zpowers_neg_one_apply_eq.lean.txt",
+      "matches_pinned_archive_audit": true
+    }
+  ],
+  "preserved_blocks": [
+    {
+      "source_path": "upstream/S_ModularCurve_Period_existsUnique_isParabolicHom_sup_zpowers_neg_one_apply_eq.lean.txt",
+      "source_lines_inclusive": [
+        4,
+        91
+      ],
+      "source_segment_sha256": "d3c82dd5804a8f1e4185640e77dda475d199505a9c74fb428424f91c1077b7bc",
+      "source_segment_bytes": 3603,
+      "destination_contains_exact_block": true
+    },
+    {
+      "source_path": "upstream/S_ModularCurve_Period_existsUnique_isParabolicHom_sup_zpowers_neg_one_apply_eq.lean.txt",
+      "source_lines_inclusive": [
+        93,
+        116
+      ],
+      "source_segment_sha256": "5bc50658cdc59a13d22407c768f0fc4b847f9f4d7fedbb7bd1c65fb73d5ab5a9",
+      "source_segment_bytes": 1040,
+      "destination_contains_exact_block": true
+    },
+    {
+      "source_path": "upstream/S_ModularCurve_Period_existsUnique_isParabolicHom_sup_zpowers_neg_one_apply_eq.lean.txt",
+      "source_lines_inclusive": [
+        118,
+        157
+      ],
+      "source_segment_sha256": "605ba77784008d9ac5d3e3afce670938c07647dae3ebb12b6ceb390ff7144fa1",
+      "source_segment_bytes": 2115,
+      "destination_contains_exact_block": true
+    },
+    {
+      "source_path": "upstream/S_ModularCurve_Period_existsUnique_isParabolicHom_sup_zpowers_neg_one_apply_eq.lean.txt",
+      "source_lines_inclusive": [
+        159,
+        169
+      ],
+      "source_segment_sha256": "1abc14931e521b4189e1b961522de980e5b20b7bb11366eeb485c4371fa4ff18",
+      "source_segment_bytes": 689,
+      "destination_contains_exact_block": true
+    }
+  ],
+  "baseline_reconstruction": {
+    "sources_in_order": [
+      "upstream/S_ModularCurve_Period_existsUnique_isParabolicHom_sup_zpowers_neg_one_apply_eq.lean.txt",
+      "upstream/Thm_ModularCurve_Period_existsUnique_isParabolicHom_sup_zpowers_neg_one_apply_eq.lean.txt"
+    ],
+    "separator": "\n",
+    "description": "Concatenate the complete original proof and complete original public statement, in that order, with exactly one LF byte inserted between them.",
+    "sha256": "753be71fbf452e819de23edb62fb94dd887e97dd28302cd40658987b83b00960",
+    "bytes": 8641,
+    "retained_as": "baseline/full-pinned-plusminus-sources.lean.txt"
+  },
+  "proof_patch": "port-plusminus.patch",
+  "proof_patch_sha256": "abf6649763b1f2d2619dc3f493e4ff36bba54de1583623ee0a7bb3e4117f87d2",
+  "proof_patch_labels": {
+    "fromfile": "upstream/plusminus-proof-and-statement-sources",
+    "tofile": "ParabolicPlusMinus.lean"
+  },
+  "patch_replay": {
+    "exit_code": 0,
+    "destination_sha256": "6d49a2d32e8d8d2f1fcadcd4256c9dae9c8069a658479017326bcec605768969",
+    "matches_destination": true,
+    "method": "GNU patch --batch --silent --output TEMP_PORT TEMP_BASE port-plusminus.patch; TEMP_BASE is the complete reconstructed baseline."
+  },
+  "public_declarations": [
+    "ModularCurve.Period.existsUnique_isParabolicHom_sup_zpowers_neg_one_apply_eq"
+  ],
+  "public_statement": {
+    "source_path": "upstream/Thm_ModularCurve_Period_existsUnique_isParabolicHom_sup_zpowers_neg_one_apply_eq.lean.txt",
+    "declaration": "ModularCurve.Period.existsUnique_isParabolicHom_sup_zpowers_neg_one_apply_eq",
+    "exact_statement_prefix_sha256": "e23839f8695e40d5c25e5a52dd32c96e2e5fc8867d27645bb474d3692b943f60",
+    "exact_statement_prefix_definition": "Bytes from theorem plus the original public name through the type, excluding the first space followed by := by and the proof.",
+    "source_and_port_prefixes_identical": true
+  },
+  "licenses": {
+    "LICENSE": {
+      "sha256": "746bc52848eabf8765635fe532e0680756a10b18e7b3fb26e7433ab4edf34034",
+      "unchanged_from_upstream": true
+    },
+    "NOTICE": {
+      "sha256": "42b1821f19a6aaa25e6811d22ab8f2fdc6433d4a37bc810b1cfafa5b6dd6b0b6",
+      "unchanged_from_upstream": true
+    },
+    "ATTRIBUTION.md": {
+      "sha256": "698fb76c8d80b2ed78ebd48b271f2ee5815b3654fb8ec5c699b21b16ce0d9698",
+      "unchanged_from_upstream": true
+    }
+  },
+  "transformations": [
+    "Replace the Mathlib umbrella and project-definition imports by the compiled actual TianyiPeriods.Basic and named current Mathlib group, parity, commutation and matrix-trace imports.",
+    "Add module/public exposure, a copyright/provenance header and an explicit closing namespace.",
+    "Replace the private root-qualified ParabolicPlusMinus.ext declaration header by the ordinary public ext in the same helper namespace; its entire toFun/map_zero/map_add implementation is unchanged.",
+    "Remove p2m_export and p2m_reactivate commands; preserve all mathematical proof bodies verbatim.",
+    "Expose the exact original public statement by an ordinary direct application of the preserved solution; restore MatrixGroups scope after leaving the helper namespace."
+  ],
+  "declaration_header_changes": [
+    {
+      "source_path": "upstream/S_ModularCurve_Period_existsUnique_isParabolicHom_sup_zpowers_neg_one_apply_eq.lean.txt",
+      "source_lines_inclusive": [
+        92,
+        92
+      ],
+      "old": "private noncomputable def _root_.ParabolicPlusMinus.ext",
+      "new": "noncomputable def ext",
+      "mathematical_body_changed": false
+    }
+  ],
+  "proof_body_changes": [],
+  "mathematical_scope": "Every actual parabolic character on Gamma extends uniquely to Gamma joined with zpowers(-1), for any additive commutative target group. No finite-index, torsion-free or finite-dimensionality premise.",
+  "no_original_pin_closure_build_claim": true,
+  "current_pin_build_status": "passed",
+  "current_pin_axiom_audit_status": "passed",
+  "build_record": "../../../../../verification/next-v0.7/parabolic-plusminus-build.json",
+  "audit_record": "../../../../../verification/next-v0.7/parabolic-plusminus-audit.json",
+  "validation_record": "../../../../../verification/next-v0.7/parabolic-plusminus-result.json",
+  "guarded_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unexpected_axioms": [],
+  "checked_on_utc": "2026-11-27T08:04:50.615506+00:00"
+}

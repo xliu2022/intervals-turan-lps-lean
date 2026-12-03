@@ -1,0 +1,4 @@
+Turán v4 source modules checked: 228 (one new umbrella import)
+Pinned LPS source modules verified: 2276 (git 6221bfc67d95a3fa9071700016df982da1d6ca7f)
+Local modules reachable from IntervalsTuran.OriginalProof.Unconditional: 2359
+Import DAG and source-token checks passed.

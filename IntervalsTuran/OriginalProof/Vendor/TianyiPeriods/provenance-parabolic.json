@@ -1,0 +1,115 @@
+{
+  "repository": "TianyiPeng/fermats-last-theorem",
+  "commit": "9e5f05a13048588eeef806e16f4cb2161801bc8a",
+  "source_lean": "v4.33.1",
+  "source_mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "destination_lean": "v4.35.0-rc2",
+  "destination_mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "status": "passed_current_pin_kernel_compile_and_public_contract_audit",
+  "destination": "ParabolicBasis.lean",
+  "destination_sha256": "6500fd9a608eba585771e85a0a50be430d2e14be4d8991f317dbe81d369db755",
+  "sources": [
+    {
+      "path": "P2M/Sol/S_ModularCurve_Period_exists_basis_parabolicHoms_of_isAddTorsionFree.lean",
+      "sha256": "bec25814a9e9a0f755c04f113e9f0d54607476fbe67968d9f150132dc2c6e4ce",
+      "retained_as": "upstream/S_ModularCurve_Period_exists_basis_parabolicHoms_of_isAddTorsionFree.lean.txt"
+    },
+    {
+      "path": "Definitions/Def_ModularCurve_HeckeAlgebraHom.lean",
+      "sha256": "65ab127c9897be9ecadea3c77cdbe2d440414f0ce2e0a0a3b3dd7f4772cc6c35",
+      "retained_as": "upstream/Def_ModularCurve_HeckeAlgebraHom.lean.txt"
+    },
+    {
+      "path": "Theorems/Thm_ModularCurve_Period_exists_basis_parabolicHoms_of_isAddTorsionFree.lean",
+      "sha256": "77236bc5fdb25a81aa122cd86d32096e613028b447716765df09e3478b951bb9",
+      "retained_as": "upstream/Thm_ModularCurve_Period_exists_basis_parabolicHoms_of_isAddTorsionFree.lean.txt"
+    }
+  ],
+  "selected_fg_lines_inclusive": [
+    17,
+    20
+  ],
+  "selected_fg_block_sha256": "2b0e01c4f4805b0a2d5c4726003208742c9f8221b28876cc247bb57577b9449f",
+  "changes": [
+    "Replace umbrella and project-specific imports with actual Basic parabolic hom definitions and direct current mathlib dependencies.",
+    "Extract the real SL₂(ℤ) finite generation instance from Def_ModularCurve_HeckeAlgebraHom.lean lines 17–20; adapt its constructor to Group.fg_iff because current Group.FG is IsMulFG. The same SL2Z_generators theorem supplies the same mathematical fact.",
+    "Use public Lean 4.35 module exports and close the upstream proof namespace explicitly.",
+    "Remove P2M metaprogramming reactivation; export the original public theorem name by directly applying the proof solution with the unchanged full statement.",
+    "In coe_basisR, replace rewriting by LinearEquiv.ofBijective_apply with a definitionally equal change goal followed by the original Θ_single lemma; this resolves current elaborator transparency without changing the lemma statement or mathematical argument.",
+    "Retain upstream haveI and if_neg style/deprecation warnings; no additional proof changes were made."
+  ],
+  "mathematical_boundary": "Supplies the actual integral parabolic-hom basis and compatible bases over every additively torsion-free commutative ring. Does not supply the period-lattice basis, its real independence, Tate comparison, or arithmetic roots.",
+  "no_original_pin_build_claim": true,
+  "destination_lines": 313,
+  "mathematical_statements_unchanged": true,
+  "selected_fg_block_byte_identical": false,
+  "unchanged_proof_blocks": [
+    {
+      "upstream_lines_inclusive": [
+        5,
+        249
+      ],
+      "sha256": "6f8702a1f7ddd0d1fc537e8a65b8149fa1a8ec8f0a293291152dd2cb69f4c910",
+      "byte_identical_in_destination": true
+    },
+    {
+      "upstream_lines_inclusive": [
+        251,
+        263
+      ],
+      "sha256": "3593d80406ca4bf13236d03bf0b1e34b99031ed886c92a9ad26c019367dab97c",
+      "byte_identical_in_destination": true
+    },
+    {
+      "upstream_lines_inclusive": [
+        266,
+        273
+      ],
+      "sha256": "96d9a7cf3b99f732ce05e94fe6742fb975bdf903170fe9602bb9da45b876fdd9",
+      "byte_identical_in_destination": true
+    }
+  ],
+  "build": {
+    "record": "external-audit/adapter-v0.6/parabolic-basis/build.json",
+    "exit_code": 0,
+    "elapsed_seconds": 6.687
+  },
+  "public_contract_audit": {
+    "record": "external-audit/adapter-v0.6/parabolic-basis/public-contract-audit.json",
+    "exit_code": 0,
+    "elapsed_seconds": 2.744
+  },
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "audited_declarations": [
+    "ModularCurve.Period.instGroupFG_SL2Z",
+    "ModularCurve.Period.exists_basis_parabolicHoms_of_isAddTorsionFree",
+    "P2MW.S_ModularCurve_Period_exists_basis_parabolicHoms_of_isAddTorsionFree.ParInt.basisR"
+  ],
+  "dependency_builds": [
+    {
+      "module": "Mathlib.GroupTheory.Transfer",
+      "record": "external-audit/adapter-v0.6/parabolic-basis/mathlib-Transfer.json",
+      "source_unmodified": true,
+      "exit_code": 0
+    },
+    {
+      "module": "Mathlib.GroupTheory.Schreier",
+      "record": "external-audit/adapter-v0.6/parabolic-basis/mathlib-Schreier.json",
+      "source_unmodified": true,
+      "exit_code": 0
+    }
+  ],
+  "diagnostic_attempt": "external-audit/adapter-v0.6/parabolic-basis/diagnostics/attempt-01-build.log",
+  "licence_notice": "Shared TianyiPeriods LICENSE, NOTICE and ATTRIBUTION.md maintained by the periods package owner; original source texts retained under upstream/.",
+  "patch": {
+    "path": "port-parabolic.patch",
+    "sha256": "7a5589b31b2db359bfdd4b7bc14546eeafe2edc67af4bc45951a00f543147a77",
+    "baseline": "complete upstream proof source",
+    "baseline_path": "upstream/S_ModularCurve_Period_exists_basis_parabolicHoms_of_isAddTorsionFree.lean.txt",
+    "baseline_sha256": "bec25814a9e9a0f755c04f113e9f0d54607476fbe67968d9f150132dc2c6e4ce"
+  }
+}

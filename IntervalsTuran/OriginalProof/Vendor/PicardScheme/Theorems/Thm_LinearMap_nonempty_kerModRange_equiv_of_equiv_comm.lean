@@ -1,0 +1,30 @@
+/-
+Copyright 2026 Anthropic, PBC. See retained upstream notices.
+Adaptations copyright (c) 2026 Xizhi Liu. Released under Apache 2.0, see LICENSE.
+Pinned source: Theorems/Thm_LinearMap_nonempty_kerModRange_equiv_of_equiv_comm.lean
+TianyiPeng/fermats-last-theorem@9e5f05a13048588eeef806e16f4cb2161801bc8a.
+-/
+module
+public import Mathlib
+public import IntervalsTuran.OriginalProof.Vendor.PicardScheme.P2M.Util
+public import IntervalsTuran.OriginalProof.Vendor.PicardScheme.P2M.Sol.S_LinearMap_nonempty_kerModRange_equiv_of_equiv_comm
+
+@[expose] public section
+set_option maxHeartbeats 1200000
+set_option synthInstance.maxHeartbeats 60000
+
+set_option autoImplicit false
+
+universe u
+
+theorem LinearMap.nonempty_kerModRange_equiv_of_equiv_comm
+    {R : Type u} [CommRing R] {C C' : ℕ → Type u}
+    [∀ i, AddCommGroup (C i)] [∀ i, Module R (C i)] [∀ i, AddCommGroup (C' i)] [∀ i, Module R (C' i)]
+    (d : ∀ i, C i →ₗ[R] C (i + 1)) (d' : ∀ i, C' i →ₗ[R] C' (i + 1))
+    (e : ∀ i, C i ≃ₗ[R] C' i) (he : ∀ i x, e (i + 1) (d i x) = d' i (e i x)) :
+    Nonempty (LinearMap.ker (d 0) ≃ₗ[R] LinearMap.ker (d' 0)) ∧
+    ∀ i, Nonempty
+      ((LinearMap.ker (d (i + 1)) ⧸ (LinearMap.range (d i)).comap (LinearMap.ker (d (i + 1))).subtype) ≃ₗ[R]
+       (LinearMap.ker (d' (i + 1)) ⧸ (LinearMap.range (d' i)).comap (LinearMap.ker (d' (i + 1))).subtype)) := by p2m_exact_reverting @_root_.P2MW.S_LinearMap_nonempty_kerModRange_equiv_of_equiv_comm.solution
+
+#print axioms LinearMap.nonempty_kerModRange_equiv_of_equiv_comm

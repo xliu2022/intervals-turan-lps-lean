@@ -1,0 +1,105 @@
+{
+  "repository": "https://github.com/TianyiPeng/fermats-last-theorem",
+  "commit": "9e5f05a13048588eeef806e16f4cb2161801bc8a",
+  "upstream_toolchain": "leanprover/lean4:v4.33.1",
+  "upstream_mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "port_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "port_mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "destination": "ParabolicPeriods.lean",
+  "status": "passed",
+  "source_files": [
+    {
+      "source_path": "P2M/Sol/S_ModularGroup_exists_eq_conj_T_zpow_of_trace_sq_eq_four.lean",
+      "source_sha256": "83fb99437cb70ea501f7616e8b4081b11a561eb67e2c0e0ded478cab06d1e5ca",
+      "source_lines": 135,
+      "retained_as": "upstream/S_ModularGroup_exists_eq_conj_T_zpow_of_trace_sq_eq_four.lean.txt",
+      "matches_pinned_archive_audit": true
+    },
+    {
+      "source_path": "Theorems/Thm_ModularGroup_exists_eq_conj_T_zpow_of_trace_sq_eq_four.lean",
+      "source_sha256": "7c255be28aebbeb28834f687a3d5848c4ee9a3ff51852376ea7192e910193c27",
+      "source_lines": 11,
+      "retained_as": "upstream/Thm_ModularGroup_exists_eq_conj_T_zpow_of_trace_sq_eq_four.lean.txt",
+      "matches_pinned_archive_audit": true
+    },
+    {
+      "source_path": "P2M/Sol/S_ModularCurve_periodMapOf_mem_parabolicHoms.lean",
+      "source_sha256": "08ac30658d00eed23e0be9aa3a8f098a477adb2b5d30aa5dd54eb11ac5d3f225",
+      "source_lines": 91,
+      "retained_as": "upstream/S_ModularCurve_periodMapOf_mem_parabolicHoms.lean.txt",
+      "matches_pinned_archive_audit": true
+    },
+    {
+      "source_path": "Theorems/Thm_ModularCurve_periodMapOf_mem_parabolicHoms.lean",
+      "source_sha256": "a1e6ffa5c1191fe59b80ba3942b99737e3a85291c5d6dae53ff3142ab611fd09",
+      "source_lines": 11,
+      "retained_as": "upstream/Thm_ModularCurve_periodMapOf_mem_parabolicHoms.lean.txt",
+      "matches_pinned_archive_audit": true
+    }
+  ],
+  "transformations": [
+    "Replace Mathlib umbrella and project definition imports by the compiled actual Periods.Basic plus named Mathlib prerequisites.",
+    "Remove P2M import/export/open metaprogramming commands outside mathematical proofs.",
+    "Preserve original helper namespaces, theorem statements, and mathematical proof bodies.",
+    "Add explicit namespace endings and ordinary direct applications exposing the original two public theorem names.",
+    "Use current module/public exports; no new mathematical premise is introduced."
+  ],
+  "initial_proof_body_changes": [],
+  "public_declarations": [
+    "ModularGroup.exists_eq_conj_T_zpow_of_trace_sq_eq_four",
+    "ModularCurve.periodMapOf_mem_parabolicHoms"
+  ],
+  "mathematical_scope": "The actual periodMapOf vanishes on trace-square-four elements. The classification proves such an SL2(Z) element is a sign times a conjugate of an integral power of T. The actual primitive/period-integral identity is supplied separately by PeriodMap, not postulated here.",
+  "no_original_pin_closure_build_claim": true,
+  "proof_patch": "port-parabolic-periods.patch",
+  "destination_sha256": "cd3367633f0fc2fb7eb8463af7593116781f52fefe970e304ef4a2d676a9e5ae",
+  "preserved_blocks": [
+    {
+      "source_path": "upstream/S_ModularGroup_exists_eq_conj_T_zpow_of_trace_sq_eq_four.lean.txt",
+      "source_lines_inclusive": [
+        16,
+        135
+      ],
+      "source_segment_sha256": "d0c52da872de557e6763108a12816f34d1d768eaaa16d2f19a62bd34ed9f631a",
+      "source_segment_bytes": 5218,
+      "destination_contains_exact_block": true
+    },
+    {
+      "source_path": "upstream/S_ModularCurve_periodMapOf_mem_parabolicHoms.lean.txt",
+      "source_lines_inclusive": [
+        19,
+        91
+      ],
+      "source_segment_sha256": "c571ae08dc4ae4281b0cf412ba3e719b2d22f4fc80665697315a6d68caa060ef",
+      "source_segment_bytes": 3447,
+      "destination_contains_exact_block": true
+    }
+  ],
+  "baseline_reconstruction": {
+    "sources_in_order": [
+      "upstream/S_ModularGroup_exists_eq_conj_T_zpow_of_trace_sq_eq_four.lean.txt",
+      "upstream/S_ModularCurve_periodMapOf_mem_parabolicHoms.lean.txt"
+    ],
+    "separator": "\n",
+    "description": "Concatenate the two complete retained source files in this order, inserting exactly one LF byte between them.",
+    "sha256": "9c35a0f08b4614f61b9f16d29e2f9db4571f394d79e9122f3ea7486f7d639f1b",
+    "bytes": 9614
+  },
+  "proof_patch_sha256": "0f7f0dfee38eb3bf39eab903333ad73652b7375a132c3b803805b3f9a056de4d",
+  "destination_lines": 253,
+  "current_pin_build_status": "passed",
+  "current_pin_axiom_audit_status": "passed",
+  "proof_body_changes": [],
+  "build_record": "../../../../../verification/next-v0.6/parabolic-periods-build.json",
+  "audit_record": "../../../../../verification/next-v0.6/parabolic-periods-audit.json",
+  "source_scope_record": "../../../../../verification/next-v0.6/parabolic-periods-source-scope.json",
+  "checked_on_utc": "2026-11-27T06:55:57.301842+00:00",
+  "axiom_checked_declarations": 2,
+  "guarded_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unexpected_axioms": [],
+  "validation_record": "../../../../../verification/next-v0.6/parabolic-periods-result.json"
+}

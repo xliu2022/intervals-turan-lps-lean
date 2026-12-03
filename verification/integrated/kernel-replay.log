@@ -1,0 +1,6 @@
+Reading the trusted import.
+Reading the project import.
+Collecting proof dependencies.
+Replaying 36781 declarations over Mathlib.
+Kernel accepted IntervalsTuran.OriginalProof.main_theorem
+Kernel accepted IntervalsTuran.OriginalProof.ordinary_density_terminal_interval

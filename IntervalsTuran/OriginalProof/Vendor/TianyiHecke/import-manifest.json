@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/TianyiPeng/fermats-last-theorem",
+  "commit": "9e5f05a13048588eeef806e16f4cb2161801bc8a",
+  "upstream_toolchain": "leanprover/lean4:v4.33.1",
+  "local_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "files": [
+    {
+      "upstream_path": "Definitions/Def_ModularForm_HeckeOperator.lean",
+      "local_path": "HeckeOperator.lean",
+      "sha256": "ac6a30184b33dd69229db91dfe206bc269ebca76463c25b970dbba7d37abe86e",
+      "byte_identical": true
+    }
+  ],
+  "scope": "Pure slash-matrix and finite-sum definitions only. No arithmetic root is imported by this module. Local kernel verification is separate from the original-pin arithmetic build."
+}

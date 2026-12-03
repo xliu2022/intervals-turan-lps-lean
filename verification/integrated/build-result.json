@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "lean": "v4.35.0-rc2",
+  "lean_commit": "11acb17ec6b07a8f9e9173e6845197929540936b",
+  "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "lps_source_commit": "6221bfc67d95a3fa9071700016df982da1d6ca7f",
+  "build_root": "IntervalsTuran",
+  "modules_total": 2403,
+  "modules_elaborated_this_session": 957,
+  "modules_from_verified_source_matched_cache": 1446,
+  "verified_turan_checkpoint_modules": 228,
+  "lps_closure_modules": 2276,
+  "original_route_local_modules": 2359,
+  "cache_archive_sha256": "1a00c7a8040bf5fc949e800873d1538639710835e3591abb98009a5b8559d372",
+  "build_method": "Project modules elaborated in import order with the pinned lean executable (-R . -o). Reused project artifacts were restricted to identical source files, identical local transitive sources and matching locked package revisions. No compiled artifacts are included in this source release.",
+  "audit_command": "lake env lean verification/integrated/Audit.lean",
+  "axiom_audit_exit_code": 0,
+  "verified_names": [
+    "IntervalsTuran.OriginalProof.Section2.LPS.sequenceCuspHeckeEigenvalueBound",
+    "IntervalsTuran.OriginalProof.main_theorem",
+    "IntervalsTuran.OriginalProof.ordinary_density_terminal_interval"
+  ],
+  "transitive_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "finished_utc": "2026-12-03T09:17:41.871073+00:00",
+  "kernel_replay": "Accepted both original-route endpoints over pinned mathlib. The command and log are included."
+}

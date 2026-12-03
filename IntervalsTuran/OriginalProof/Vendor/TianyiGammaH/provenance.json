@@ -1,0 +1,121 @@
+{
+  "repository": "TianyiPeng/fermats-last-theorem",
+  "commit": "9e5f05a13048588eeef806e16f4cb2161801bc8a",
+  "source_lean": "v4.33.1",
+  "source_mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "destination_lean": "v4.35.0-rc2",
+  "destination_mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "changes": [
+    "Extract only the genuine GammaH subgroup, normality, conjugation and gamma0Units surjectivity declarations, preserving their mathematical bodies and rebuilding only the original namespace/section context.",
+    "Replace import headers with the direct current-project dependencies; no cohomology carrier, HeckeData, period lattice or geometric definition is substituted.",
+    "GammaH.lean adds module and exposed public exports.",
+    "HeckeOperatorFormsGammaH.lean keeps a legacy header because Lean 4.35 rejects importing the existing legacy TianyiHecke.HeckeOperator from a module. The old vendor is unchanged.",
+    "Retain the complete original mathematical body of Def_CuspForm_HeckeOperatorFormsGammaH.lean (lines 5–262), including its actual StableT-dependent branch.",
+    "Add source and licence notices; preserve LICENSE, NOTICE and ATTRIBUTION.md."
+  ],
+  "extractions": [
+    {
+      "destination": "GammaH.lean",
+      "upstream_path": "Definitions/Def_CohCarrier_Level.lean",
+      "upstream_sha256": "1e836541512cd0bbc0ef12714edaf4e56db6b27cdd458cb1d533fb8999a6f72e",
+      "selected_line_ranges": [
+        [
+          111,
+          154
+        ],
+        [
+          261,
+          282
+        ]
+      ],
+      "mathematical_blocks_byte_identical": true,
+      "retained_upstream_path": "external-audit/adapter-v0.5/selected-source/Definitions/Def_CohCarrier_Level.lean",
+      "selected_blocks": [
+        {
+          "lines_inclusive": [
+            111,
+            154
+          ],
+          "sha256": "99a33ab002bc41366a550c671d17f052a57edfc8623f07e223f08e26ab5254d5",
+          "byte_identical_in_destination": true
+        },
+        {
+          "lines_inclusive": [
+            261,
+            282
+          ],
+          "sha256": "15e8c846daf84c22d5fc8236475c71c42abe98ca3dc0fc833cb0a792a0860e59",
+          "byte_identical_in_destination": true
+        }
+      ]
+    },
+    {
+      "destination": "GammaH.lean",
+      "upstream_path": "Definitions/Def_CohCarrier_Inst.lean",
+      "upstream_sha256": "966960f6453002d8747c46fec577d36e972bf32e3a6f14a30456dd1be7b2cb62",
+      "selected_line_ranges": [
+        [
+          39,
+          53
+        ]
+      ],
+      "mathematical_blocks_byte_identical": true,
+      "retained_upstream_path": "external-audit/adapter-v0.5/selected-source/Definitions/Def_CohCarrier_Inst.lean",
+      "selected_blocks": [
+        {
+          "lines_inclusive": [
+            39,
+            53
+          ],
+          "sha256": "3984951dd4dff8986c8234cfad11fdd1a0783373403e18c604f6af6ff245d332",
+          "byte_identical_in_destination": true
+        }
+      ]
+    },
+    {
+      "destination": "HeckeOperatorFormsGammaH.lean",
+      "upstream_path": "Definitions/Def_CuspForm_HeckeOperatorFormsGammaH.lean",
+      "upstream_sha256": "bb4295748caeb40ee0e19892dedef6dcd12459187985dfcc8ec617e631e9c70b",
+      "selected_line_ranges": [
+        [
+          5,
+          262
+        ]
+      ],
+      "mathematical_blocks_byte_identical": true,
+      "retained_upstream_path": "external-audit/adapter-v0.5/selected-source/Definitions/Def_CuspForm_HeckeOperatorFormsGammaH.lean",
+      "selected_blocks": [
+        {
+          "lines_inclusive": [
+            5,
+            262
+          ],
+          "sha256": "0d20153b4dd1e2a4223389bec0f4996529a0d173190eeaa01d1c3b8f3dde3ee7",
+          "byte_identical_in_destination": true
+        }
+      ]
+    }
+  ],
+  "files": {
+    "GammaH.lean": {
+      "sha256": "018cea40ebf851a572192841b776e0b2e517b9dff1d0aac5ba8623703df282c5",
+      "lines": 127,
+      "module_system": "module_public"
+    },
+    "HeckeOperatorFormsGammaH.lean": {
+      "sha256": "2dae9b4e5e0de1998e3e6f7d74a619006ee5b89bfe6b2bbad89e04d8b327120e",
+      "lines": 273,
+      "module_system": "legacy_required_by_existing_dependency"
+    }
+  },
+  "compile_status": "passed_current_pin",
+  "retained_upstream_source_root": "external-audit/adapter-v0.5/selected-source",
+  "upstream_sources_match_fixed_archive_index": true,
+  "does_not_claim_mainH_or_foreign_closure_build": true,
+  "validation_record": "verification/next-v0.5/gammah-transport-result.json",
+  "licence_files": {
+    "LICENSE": "746bc52848eabf8765635fe532e0680756a10b18e7b3fb26e7433ab4edf34034",
+    "NOTICE": "42b1821f19a6aaa25e6811d22ab8f2fdc6433d4a37bc810b1cfafa5b6dd6b0b6",
+    "ATTRIBUTION.md": "698fb76c8d80b2ed78ebd48b271f2ee5815b3654fb8ec5c699b21b16ce0d9698"
+  }
+}

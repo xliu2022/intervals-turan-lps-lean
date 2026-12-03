@@ -1,0 +1,66 @@
+name: Verify the LPS proof of the Turán interval theorem
+
+on:
+  workflow_dispatch:
+    inputs:
+      authorization_relationship:
+        description: Your relationship to the substantive formalization
+        required: true
+        type: choice
+        options:
+          - I am a responsible author or maintainer
+          - I have approval from a responsible author or maintainer
+
+permissions:
+  contents: read
+
+jobs:
+  proof-audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 320
+    env:
+      LEAN_NUM_THREADS: "3"
+      MATHLIB_NO_CACHE_ON_UPDATE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify the source manifest and the imported LPS proof
+        run: |
+          sha256sum --check --quiet SHA256SUMS
+          python3 scripts/check_integrated_sources.py
+      - uses: jlumbroso/free-disk-space@54081f138730dfa15788a46383842cd2f914a1be
+        with:
+          android: true
+          dotnet: true
+          haskell: true
+          large-packages: false
+          docker-images: true
+          swap-storage: false
+      - uses: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+        with:
+          auto-config: false
+          use-mathlib-cache: false
+          use-github-cache: false
+      - name: Check the replay program on the pinned Lean toolchain
+        run: lean verification/integrated/ReplayRelative.lean
+      - name: Fetch the pinned Mathlib artifacts
+        run: lake exe cache get
+      - name: Build the theorem, Challenge and Solution
+        run: lake build
+      - name: Audit the route from the compared theorem to the Hecke bound
+        run: lake env lean verification/integrated/Audit.lean
+      - name: Replay the original proof endpoints over pinned Mathlib
+        run: bash scripts/replay-proof.sh
+
+  palomar:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@351a8fde2398f75215fc3e4ada37061d0ef4f151
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: 351a8fde2398f75215fc3e4ada37061d0ef4f151
+      request_id: turanlps0001
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: >-
+        {"comparator_config_path":"comparator.json","authorization_relationship":"${{ inputs.authorization_relationship }}"}

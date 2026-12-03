@@ -1,0 +1,37 @@
+/-
+Copyright 2026 Anthropic, PBC. See retained upstream notices.
+Adaptations copyright (c) 2026 Xizhi Liu. Released under Apache 2.0, see LICENSE.
+Pinned source: Theorems/Thm_Algebra_exists_monic_irreducible_map_algebraicClosure_hypersurfaceModel_of_forall_isSeparable.lean
+TianyiPeng/fermats-last-theorem@9e5f05a13048588eeef806e16f4cb2161801bc8a.
+-/
+module
+public import Mathlib
+public import IntervalsTuran.OriginalProof.Vendor.PicardScheme.P2M.Util
+public import IntervalsTuran.OriginalProof.Vendor.PicardScheme.P2M.Sol.S_Algebra_exists_monic_irreducible_map_algebraicClosure_hypersurfaceModel_of_forall_isSeparable
+
+@[expose] public section
+set_option maxHeartbeats 1200000
+set_option synthInstance.maxHeartbeats 60000
+
+set_option autoImplicit false
+
+universe u v w
+
+theorem Algebra.exists_monic_irreducible_map_algebraicClosure_hypersurfaceModel_of_forall_isSeparable
+    (k : Type u) [Field k] {R : Type v} {C : Type w} [CommRing R] [IsDomain R] [Algebra k R]
+    [Algebra.FiniteType k R] [CommRing C] [IsDomain C] [Algebra k C] [Algebra R C]
+    [IsScalarTower k R C] [Algebra.FiniteType R C] [FaithfulSMul R C]
+    (hgi : ∀ θ : FractionRing C,
+      IsSeparable (IntermediateField.adjoin k (Set.range (algebraMap R (FractionRing C)))) θ →
+      θ ∈ IntermediateField.adjoin k (Set.range (algebraMap R (FractionRing C)))) :
+    ∃ r : R, r ≠ 0 ∧ ∃ (d : ℕ) (z : Fin d → C) (w : C) (F : Polynomial (MvPolynomial (Fin d) R))
+      (g : MvPolynomial (Fin d) R),
+      AlgebraicIndependent R z ∧ F.Monic ∧
+      F.eval₂ (MvPolynomial.aeval z : MvPolynomial (Fin d) R →ₐ[R] C).toRingHom w = 0 ∧
+      Irreducible (F.map (MvPolynomial.map (algebraMap R (AlgebraicClosure (FractionRing R))))) ∧
+      g ≠ 0 ∧
+      (∀ c : C, ∃ m M : ℕ, 0 < M ∧
+        ((MvPolynomial.aeval z g) ^ m * c) ^ M ∈ Algebra.adjoin R (insert w (Set.range z))) ∧
+      (∀ c : C, ∃ n : ℕ, IsIntegral (Algebra.adjoin R (Set.range z)) (r ^ n • c)) := by p2m_exact_reverting @_root_.P2MW.S_Algebra_exists_monic_irreducible_map_algebraicClosure_hypersurfaceModel_of_forall_isSeparable.solution
+
+#print axioms Algebra.exists_monic_irreducible_map_algebraicClosure_hypersurfaceModel_of_forall_isSeparable

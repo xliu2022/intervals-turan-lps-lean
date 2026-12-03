@@ -1,0 +1,105 @@
+{
+  "repository": "https://github.com/TianyiPeng/fermats-last-theorem",
+  "commit": "9e5f05a13048588eeef806e16f4cb2161801bc8a",
+  "source_path": "P2M/Sol/S_ModularCurve_eq_zero_of_forall_re_periodOf_eq_zero.lean",
+  "source_sha256": "5334d387a6fa346b827319b571cb2104ec7baa80732c912bed022b1c55c3815e",
+  "retained_source_path": "external-audit/adapter-v0.6/selected-source/P2M/Sol/S_ModularCurve_eq_zero_of_forall_re_periodOf_eq_zero.lean",
+  "body_source_lines_inclusive": [
+    6,
+    310
+  ],
+  "removed_commands": [
+    "p2m_export",
+    "p2m_open"
+  ],
+  "body_sha256": "3336489638e3a637d0af0930183b642aa3808b858969cb27d5ae8195e557d236",
+  "initial_extraction_path": "verification/next-v0.6/real-nondegeneracy-baseline.lean.txt",
+  "initial_extraction_sha256": "ae26c6d683240c138b4636d57d2b6a1d872552d71863dddb9fce429c95de15b0",
+  "verification_status": "CURRENT_PIN_BUILD_AND_FINAL_PROJECT_AXIOM_AUDIT_PASSED",
+  "upstream_toolchain": "leanprover/lean4:v4.33.1",
+  "upstream_mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "port_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "port_mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "destination": "RealNondegeneracy.lean",
+  "destination_sha256": "bd4484ced5fee425a8b6ec3f584b53e37265ded96a095f4694cb6945b31d5a71",
+  "destination_bytes": 15378,
+  "destination_lines": 333,
+  "source_files": [
+    {
+      "source_path": "P2M/Sol/S_ModularCurve_eq_zero_of_forall_re_periodOf_eq_zero.lean",
+      "source_sha256": "5334d387a6fa346b827319b571cb2104ec7baa80732c912bed022b1c55c3815e",
+      "source_lines": 310,
+      "retained_as": "upstream/S_ModularCurve_eq_zero_of_forall_re_periodOf_eq_zero.lean.txt"
+    },
+    {
+      "source_path": "Theorems/Thm_ModularCurve_eq_zero_of_forall_re_periodOf_eq_zero.lean",
+      "source_sha256": "6310a75876e285ab84ef3f888f444fd95bcbb9a948fe052a27c2acef6eeb6163",
+      "source_lines": 12,
+      "retained_as": "upstream/Thm_ModularCurve_eq_zero_of_forall_re_periodOf_eq_zero.lean.txt"
+    }
+  ],
+  "preserved_blocks": [
+    {
+      "source_path": "upstream/S_ModularCurve_eq_zero_of_forall_re_periodOf_eq_zero.lean.txt",
+      "source_lines_inclusive": [
+        6,
+        13
+      ],
+      "source_segment_sha256": "6d9d67786a1cac2770d93732ca63ec925485e027312bf7f375ff0aabeb3b5c25",
+      "source_segment_bytes": 235,
+      "destination_contains_exact_block": true
+    },
+    {
+      "source_path": "upstream/S_ModularCurve_eq_zero_of_forall_re_periodOf_eq_zero.lean.txt",
+      "source_lines_inclusive": [
+        15,
+        15
+      ],
+      "source_segment_sha256": "83432c9d37d2f7efae9cdb02283a49cb7e135c96179db91c398c5ff1d22beee9",
+      "source_segment_bytes": 34,
+      "destination_contains_exact_block": true
+    },
+    {
+      "source_path": "upstream/S_ModularCurve_eq_zero_of_forall_re_periodOf_eq_zero.lean.txt",
+      "source_lines_inclusive": [
+        17,
+        310
+      ],
+      "source_segment_sha256": "ac396717c3bcc7aa33666ce96febc36108b963c4814f90d2b6fa20f185589844",
+      "source_segment_bytes": 13960,
+      "destination_contains_exact_block": true
+    }
+  ],
+  "baseline_reconstruction": {
+    "sources_in_order": [
+      "upstream/S_ModularCurve_eq_zero_of_forall_re_periodOf_eq_zero.lean.txt",
+      "upstream/Thm_ModularCurve_eq_zero_of_forall_re_periodOf_eq_zero.lean.txt"
+    ],
+    "separator": "\n",
+    "sha256": "63b3a5371fb9883357cd416f9e04ee2e138c31b6c35ab0e3a0f9148918af6fed",
+    "bytes": 15134
+  },
+  "proof_patch": "port-real.patch",
+  "proof_patch_sha256": "1bd2d52f20bbfafdccca3e5e7e703ab9cdfcdd9d3c30a9906f9afb17a01d8eac",
+  "proof_patch_labels": {
+    "fromfile": "baseline/full-pinned-real-nondegeneracy-sources.lean",
+    "tofile": "IntervalsTuran/OriginalProof/Vendor/TianyiPeriods/RealNondegeneracy.lean"
+  },
+  "public_declarations": [
+    "ModularCurve.eq_zero_of_forall_re_periodOf_eq_zero"
+  ],
+  "transformations": [
+    "Replace upstream Mathlib umbrella and P2M wrapper imports by the compiled actual PeriodMap plus current Mathlib prerequisites.",
+    "Remove only P2M import/export/open registration commands.",
+    "Keep the original helper namespace and every mathematical proof body unchanged.",
+    "Close the original helper namespace explicitly and expose the original theorem name using an ordinary application of its original solution.",
+    "Add module/public export declarations and wrapper MatrixGroups scope."
+  ],
+  "proof_body_changes": [],
+  "current_pin_build_status": "passed",
+  "build_record": "verification/next-v0.6/real-nondegeneracy-build.json",
+  "current_pin_axiom_audit_status": "passed_in_final_project_audit",
+  "no_original_pin_closure_build_claim": true,
+  "checked_on_utc": "2026-11-27T06:57:20.804828+00:00",
+  "final_project_audit_record": "verification/fresh/all-project-axioms.json"
+}

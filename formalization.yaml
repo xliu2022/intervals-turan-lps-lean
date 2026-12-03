@@ -1,0 +1,119 @@
+version: "v0.4"
+
+project:
+  name: "Intervals of hypergraph Turán densities via LPS graphs"
+  description: >-
+    For each integer r ≥ 3 there is a δ > 0 such that every x in [1 − δ, 1]
+    is the ordinary Turán density of a family of finite simple r-uniform
+    hypergraphs. The family may depend on x and may be infinite. Its density
+    is the limit of the largest number of edges in an n-vertex hypergraph
+    avoiding the family, divided by the binomial coefficient n choose r.
+    This formalization follows Liu and Pikhurko's proof using degree-138
+    Lubotzky–Phillips–Sarnak Cayley graphs.
+  authors: ["Xizhi Liu"]
+  responsible_maintainers: ["Xizhi Liu"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C65", "05C35", "05C50"]
+
+sources:
+  - title: "Intervals of hypergraph Turán densities"
+    authors: ["Xizhi Liu", "Oleg Pikhurko"]
+    type: paper
+    id: "arXiv:2605.25914v1"
+    location: "https://arxiv.org/abs/2605.25914v1"
+    relationship: formalizes
+    note: >-
+      Theorem 1.1 is the compared result. Sections 2–5 supply the spectral
+      construction, the slowly decreasing sequence, the interval construction,
+      the lift in uniformity and the complete joins.
+  - title: "Ramanujan graphs"
+    authors: ["Alexander Lubotzky", "Ralph Phillips", "Peter Sarnak"]
+    type: paper
+    id: "doi:10.1007/BF02126799"
+    location: "https://doi.org/10.1007/BF02126799"
+    relationship: background
+    note: "The Turán construction uses the Cayley graphs with p = 137."
+
+related_formalizations:
+  - id: "https://github.com/xliu2022/LPS1988Ramanujan-Lean/tree/6221bfc67d95a3fa9071700016df982da1d6ca7f"
+    relationship: builds-on
+    note: >-
+      PALOMAR-2026-12-03-000015 v1 records the upstream PSL and PGL graph
+      theorems. This proof imports the weight-two Hecke eigenvalue bound
+      from the same source revision and specializes it to the levels (4q_j)².
+      The source archive, original licences and vendor attributions are
+      included. The source checker verifies the namespace change module by module.
+  - id: "https://github.com/xliu2022/intervals-turan-lean/tree/2a3dc325147951c31ef1ed0268478c878ea296ad"
+    relationship: builds-on
+    note: >-
+      PALOMAR-2026-11-27-000038 v1 proves the same theorem using
+      Margulis–Gabber–Galil graphs. This project reuses its independent Challenge, the
+      extremal-number comparison and shared hypergraph foundations. The LPS
+      Solution calls OriginalProof.ordinary_density_terminal_interval.
+  - id: "upstream/intervals_turan_original_route_checkpoint-v4.zip"
+    relationship: builds-on
+    note: >-
+      The archive contains the original Turán development through its conditional
+      Hecke reduction, including the source manifests for the TuranUniversality
+      foundations. scripts/check_integrated_sources.py pins the archive by SHA-256.
+
+status:
+  scope: >-
+    The compared declaration proves Theorem 1.1 for every r ≥ 3, including
+    both endpoints, and supplies a forbidden family for each density.
+    The interval width is existential.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: other
+      models: ["OpenAI GPT"]
+      tool_setup: >-
+        The maintainer reports that GPT generated most of the original Turán
+        proof and the author maintains it. The pinned LPS upstream metadata
+        also records GPT use for its original Lean formalization.
+    - method: agent
+      models: ["OpenAI GPT-6"]
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        Codex reused the earlier independent Challenge, connected its limit
+        statement to the integrated LPS proof, and prepared the provenance
+        record, module-header change, route audit and mechanical preflight.
+
+fidelity:
+  divergences: >-
+    Finite hypergraphs have labelled vertex sets Fin n. A copy is injective
+    on all vertices, including isolated ones, and preserves edges. The
+    Challenge takes the supremum of attainable edge counts, with value
+    zero for the empty set in the natural numbers. Solution proves equality
+    with the library extremal number at every n and uses convergence to the
+    library's ordinary Turán density. The spectral input is obtained for the
+    paper's prime sequence using the weight-two Hecke bound at p = 137,
+    the Fourier coefficient estimates and the zero-sum adjacency bound.
+
+review:
+  status: "agent-reviewed"
+  notes: >-
+    Codex checked the quantifiers, embedding relation, normalization and
+    proof entry against Theorem 1.1 and its registered Challenge. The
+    integrated audit inspects the direct calls in the proof terms and their
+    transitive axioms. verification/integrated/ contains the original audit
+    and the kernel replay over pinned Mathlib. Independent human review of
+    this integrated proof is undocumented.
+
+alignment:
+  namespace: "IntervalsTuran"
+  statements:
+    - source: "Theorem 1.1 of arXiv:2605.25914v1"
+      lean: "IntervalsTuran.terminal_interval_of_turan_density_limits"
+      module: "Solution"
+      status: proved
+      note: >-
+        OriginalProof.ordinary_density_terminal_interval supplies the forbidden
+        family. SetFamily.extremalEdgeCount_eq and SetFamily.extremalDensity_tendsto
+        give the limit in the independent statement.

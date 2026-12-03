@@ -1,0 +1,95 @@
+{
+  "repository": "https://github.com/TianyiPeng/fermats-last-theorem",
+  "commit": "9e5f05a13048588eeef806e16f4cb2161801bc8a",
+  "upstream_toolchain": "leanprover/lean4:v4.33.1",
+  "upstream_mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "port_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "port_mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "original_sources": [
+    {
+      "path": "P2M/Sol/S_Module_End_exists_monic_map_eq_charpoly_and_charpoly_eq_sq_of_span_real_dual_eq_top.lean",
+      "sha256": "4724f90ac7fee7c1becd3b9b6fd441537cd8e1f8727fc0cfda53fa3c203110e4",
+      "lines": 199,
+      "bytes": 10740,
+      "retained_copy": "upstream/S_Module_End_exists_monic_map_eq_charpoly_and_charpoly_eq_sq_of_span_real_dual_eq_top.lean.txt"
+    },
+    {
+      "path": "Theorems/Thm_Module_End_exists_monic_map_eq_charpoly_and_charpoly_eq_sq_of_span_real_dual_eq_top.lean",
+      "sha256": "3fa51e3f366535c5ee76e6ca0625f4501c576dbaef34f5d9689c672945d75f49",
+      "lines": 16,
+      "bytes": 1080,
+      "retained_copy": "upstream/Thm_Module_End_exists_monic_map_eq_charpoly_and_charpoly_eq_sq_of_span_real_dual_eq_top.lean.txt"
+    }
+  ],
+  "preserved_mathematical_body": {
+    "source_path": "P2M/Sol/S_Module_End_exists_monic_map_eq_charpoly_and_charpoly_eq_sq_of_span_real_dual_eq_top.lean",
+    "lines_inclusive": [
+      3,
+      199
+    ],
+    "sha256": "858a21efd699f78bf9132f56e54f78cc825e121267db59ee1725248fa4922228",
+    "byte_identical_in_port": true
+  },
+  "public_statement_unchanged": true,
+  "proof_body_changes": 0,
+  "structural_changes": [
+    "Replaced the Mathlib umbrella and P2M.Util imports with seven named Mathlib prerequisites.",
+    "Added the current Lean module header and exposed public section.",
+    "Closed the original proof namespace explicitly.",
+    "Exposed the original public theorem by ordinary exact application of the original solution instead of p2m_exact_reverting."
+  ],
+  "imports": [
+    "Mathlib.LinearAlgebra.Charpoly.ToMatrix",
+    "Mathlib.RingTheory.Norm.Transitivity",
+    "Mathlib.RingTheory.Complex",
+    "Mathlib.RingTheory.Polynomial.GaussLemma",
+    "Mathlib.RingTheory.Polynomial.RationalRoot",
+    "Mathlib.FieldTheory.Perfect",
+    "Mathlib.Tactic.Ring"
+  ],
+  "port_file": {
+    "path": "CharacteristicPolynomial.lean",
+    "sha256": "367879aed60ccbbfceca33768f3253f4434a526978a6051189fada1d900dd73a",
+    "lines": 233,
+    "bytes": 12548
+  },
+  "patch": {
+    "path": "port.patch",
+    "sha256": "b0959bb9beb0e4653d33c7a07d8b5dd6a5736b04c972d95f86f3dd3c44060cc9"
+  },
+  "licenses": {
+    "LICENSE": {
+      "sha256": "746bc52848eabf8765635fe532e0680756a10b18e7b3fb26e7433ab4edf34034",
+      "unchanged_from_upstream": true
+    },
+    "NOTICE": {
+      "sha256": "42b1821f19a6aaa25e6811d22ab8f2fdc6433d4a37bc810b1cfafa5b6dd6b0b6",
+      "unchanged_from_upstream": true
+    },
+    "ATTRIBUTION.md": {
+      "sha256": "698fb76c8d80b2ed78ebd48b271f2ee5815b3654fb8ec5c699b21b16ce0d9698",
+      "unchanged_from_upstream": true
+    }
+  },
+  "validation": {
+    "compile": "passed",
+    "exact_types": "passed",
+    "axiom_audit": "passed",
+    "axiom_checked_declarations": [
+      "P2MW.S_Module_End_exists_monic_map_eq_charpoly_and_charpoly_eq_sq_of_span_real_dual_eq_top.RatAnCharpoly.map_charpoly_eq_mul_conj",
+      "P2MW.S_Module_End_exists_monic_map_eq_charpoly_and_charpoly_eq_sq_of_span_real_dual_eq_top.RatAnCharpoly.exists_map_rat_eq_of_sq_eq",
+      "P2MW.S_Module_End_exists_monic_map_eq_charpoly_and_charpoly_eq_sq_of_span_real_dual_eq_top.RatAnCharpoly.exists_map_int_eq_of_sq_eq",
+      "P2MW.S_Module_End_exists_monic_map_eq_charpoly_and_charpoly_eq_sq_of_span_real_dual_eq_top.solution",
+      "Module.End.exists_monic_map_eq_charpoly_and_charpoly_eq_sq_of_span_real_dual_eq_top"
+    ],
+    "permitted_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "build_record": "verification/next-v0.5/period-polynomial-build.json",
+    "audit_record": "verification/next-v0.5/period-polynomial-axioms.json"
+  },
+  "scope": "Current-pin explicit split port; not an original-pin external closure build and not a construction of the geometric period comparison."
+}

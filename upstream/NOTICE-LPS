@@ -1,0 +1,34 @@
+LPS formalization checkpoint v0.5, organized 2026-11-27 for Xizhi Liu.
+
+This package retains mathematical sources from the user's Intervals of
+hypergraph Turan densities project, checkpoint version 4. Original authored
+source copyrights and the Apache-2.0 license are retained. The original
+complete checkpoint is included as historical evidence.
+
+Vendor sources from QudeLeap/Lean-QECert and official mathlib retain their
+source notices, import manifests, patches and license files in their original
+subdirectories. Each supplementary package retains its own provenance.
+
+Tianyi source ports are from TianyiPeng/fermats-last-theorem, commit
+9e5f05a13048588eeef806e16f4cb2161801bc8a, under Apache-2.0. The v0.4 ports of
+finite Hecke operators and the actual TateModule section are retained in
+IntervalsTuran/OriginalProof/Vendor/TianyiHecke and TianyiTate. The v0.5
+ports of actual Frobenius/residue-field suppliers, GammaH cusp operators,
+and the integral characteristic-polynomial proof are retained in
+TianyiFrobenius, TianyiGammaH and TianyiPeriodPolynomial. Each directory
+retains the original LICENSE, NOTICE, ATTRIBUTION.md and exact source
+provenance, including extracted ranges and explicit API adaptations.
+Original mathematical work retains its upstream attribution.
+
+Newly authored proofs, packaging, verification tools and documentation are
+by Xizhi Liu. The previous 120 mathematical modules remain unchanged in
+v0.5; five authored modules and seven explicitly attributed vendor modules
+extend the current scope to 132. The 12 additions have individually compiled
+at the main project pin. Final integrated validation and declaration counts
+are recorded in verification/fresh/checkpoint-result.json; the external
+original-pin build is a separate, currently paused verification effort.
+
+The fixed-137 graph girth theorem is proved. The final sharp spectral and
+generation interfaces still require actual modular-curve period comparison,
+reduction, purity and quadratic-relation suppliers. This checkpoint does
+not claim an unconditional Ramanujan theorem or the full LPS paper.
